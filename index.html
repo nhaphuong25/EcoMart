@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Siêu thị eccomart - rau củ, trái cây, thực phẩm tươi sạch mỗi ngày">
+    <meta name="keywords" content="eccomart, siêu thị, thực phẩm tươi, rau củ, trái cây, sống xanh">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>eccomart - Siêu thị trực tuyến</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Css Styles -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" type="text/css">
+    <link rel="stylesheet" href="css/font-awesome.min.css" type="text/css">
+    <link rel="stylesheet" href="css/elegant-icons.css" type="text/css">
+    <link rel="stylesheet" href="css/nice-select.css" type="text/css">
+    <link rel="stylesheet" href="css/jquery-ui.min.css" type="text/css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css" type="text/css">
+    <link rel="stylesheet" href="css/slicknav.min.css" type="text/css">
+    <link rel="stylesheet" href="css/style.css" type="text/css">
+    <link rel="stylesheet" href="css/eccomart.css" type="text/css">
+    <link rel="stylesheet" href="css/index.css?v=3" type="text/css">
+</head>
+
+<body>
+    <!-- Page Preloder -->
+    <div id="preloder">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Humberger Begin -->
+    <div class="humberger__menu__overlay"></div>
+    <div class="humberger__menu__wrapper">
+        <div class="humberger__menu__logo">
+            <a href="./index.html"><img src="img/logo-eccomart.png" alt="eccomart"></a>
+        </div>
+        <div class="humberger__menu__cart">
+            <ul>
+                <li><a href="#"><i class="fa fa-heart"></i> <span>0</span></a></li>
+                <li><a href="./shoping-cart.html"><i class="fa fa-shopping-bag"></i> </a></li>
+            </ul>
+            <div class="header__cart__price">Tạm tính: <span data-cart-total>0đ</span></div>
+        </div>
+        <div class="humberger__menu__widget">
+            <div class="header__top__right__auth">
+                <a href="#"><i class="fa fa-user"></i> Đăng nhập</a>
+            </div>
+        </div>
+        <nav class="humberger__menu__nav mobile-menu">
+            <ul>
+                <li class="active"><a href="./index.html">Trang chủ</a></li>
+                <li><a href="./shop-grid.html">Sản phẩm</a></li>
+                <li><a href="./shop-grid.html">Danh mục</a></li>
+                <li><a href="./blog.html">Tin tức</a></li>
+                <li><a href="./contact.html">Liên hệ</a></li>
+            </ul>
+        </nav>
+        <div class="humberger__menu__contact">
+            <ul>
+                <li><i class="fa fa-envelope"></i> eccomart@gmail.com</li>
+                <li>Giao hàng tận nơi · Đóng gói thân thiện môi trường</li>
+            </ul>
+        </div>
+    </div>
+    <!-- Humberger End -->
+
+    <!-- Header Section Begin -->
+    <header class="header">
+        <div class="eco-topbar">Giao hàng tận nơi · Đóng gói bằng túi giấy thân thiện môi trường</div>
+        <div class="container">
+            <div class="row header__main">
+                <div class="col-lg-3 col-md-6 col-6">
+                    <div class="header__logo">
+                        <a href="./index.html"><img src="img/logo-eccomart.png" alt="eccomart"></a>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-12 order-3 order-md-2">
+                    <form action="#" class="eco-search">
+                        <input type="text" placeholder="Tìm rau củ, trái cây, đồ dùng xanh...">
+                        <button type="submit" class="site-btn">Tìm</button>
+                    </form>
+                </div>
+                <div class="col-lg-3 col-md-6 col-6 order-2 order-md-3">
+                    <div class="eco-header-actions">
+                        <a href="#" class="eco-login"><i class="fa fa-user-o"></i> Đăng nhập</a>
+                        <a href="./shoping-cart.html" class="eco-cart"><i class="fa fa-shopping-bag"></i> Giỏ hàng</a>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-12">
+                    <nav class="header__menu eco-menu">
+                        <ul>
+                            <li class="active"><a href="./index.html">Trang chủ</a></li>
+							<li><a href="./blog-details.html">Giới thiệu</a></li>
+                            <li><a href="./shop-grid.html">Sản phẩm</a></li>
+                            <li><a href="./blog.html">Bài viết</a></li>
+                            <li><a href="./contact.html">Liên hệ</a></li>
+
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+            <div class="humberger__open">
+                <i class="fa fa-bars"></i>
+            </div>
+        </div>
+    </header>
+    <!-- Header Section End -->
+
+    <!-- Hero Section Begin -->
+    <section class="hero">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 d-none d-lg-block">
+                    <div class="hero__categories">
+                        <div class="hero__categories__all">
+                            <i class="fa fa-bars"></i>
+                            <span>Danh mục sản phẩm</span>
+                        </div>
+                        <ul>
+                            <li><a href="shop-grid.html?cat=rau-cu">Rau củ tươi</a></li>
+                            <li><a href="shop-grid.html?cat=trai-cay">Trái cây</a></li>
+                            <li><a href="shop-grid.html?cat=thit-hai-san">Thịt và hải sản</a></li>
+                            <li><a href="shop-grid.html?cat=trung-sua">Trứng và sữa</a></li>
+                            <li><a href="shop-grid.html?cat=do-uong">Thức uống dinh dưỡng</a></li>
+                            <li><a href="shop-grid.html?cat=huu-co">Thực phẩm hữu cơ</a></li>
+                            <li><a href="shop-grid.html?cat=ngu-coc">Ngũ cốc và hạt</a></li>
+                            <li><a href="shop-grid.html?cat=che-bien">Thực phẩm chế biến</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-9">
+                    <div class="hero__item eco-hero set-bg" data-setbg="img/hero/banner.jpg">
+                        <div class="hero__text">
+                            <span class="eco-tag">Go eco, go Ecco</span>
+                            <h2>Thực phẩm tươi sạch,<br><em>sống xanh mỗi ngày</em></h2>
+                            <p>Rau củ, trái cây, thực phẩm organic và đồ dùng thân thiện môi trường, chọn lọc từ nông trại Việt và giao tận nhà bạn.</p>
+                            <a href="#" class="primary-btn">Mua sắm ngay</a>
+                            <a href="#" class="eco-btn-outline">Xem ưu đãi</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Hero Section End -->
+
+    <!-- Categories Section Begin -->
+    <section class="categories eco-categories">
+        <div class="container">
+            <div class="eco-section-head">
+                <h2>Danh mục sản phẩm</h2>
+                <a href="./shop-grid.html">Xem tất cả <i class="fa fa-arrow-right"></i></a>
+            </div>
+            <div class="categories__slider owl-carousel eco-cat-slider">
+                <div class="eco-cat-item">
+                    <a href="./shop-grid.html?cat=rau-cu" class="eco-cat eco-cat--peach">
+                        <span class="eco-cat__art"><img src="img/cat-cutout/menu2.png" alt="Rau củ tươi"></span>
+                        <h5>Rau củ tươi</h5>
+                    </a>
+                </div>
+                <div class="eco-cat-item">
+                    <a href="./shop-grid.html?cat=trai-cay" class="eco-cat eco-cat--green">
+                        <span class="eco-cat__art"><img src="img/cat-cutout/menu1.png" alt="Trái cây"></span>
+                        <h5>Trái cây</h5>
+                    </a>
+                </div>
+                <div class="eco-cat-item">
+                    <a href="./shop-grid.html?cat=thit-hai-san" class="eco-cat eco-cat--green">
+                        <span class="eco-cat__art"><img src="img/cat-cutout/menu3.png" alt="Thịt và hải sản"></span>
+                        <h5>Thịt và hải sản</h5>
+                    </a>
+                </div>
+                <div class="eco-cat-item">
+                    <a href="./shop-grid.html?cat=trung-sua" class="eco-cat eco-cat--peach">
+                        <span class="eco-cat__art"><img src="img/cat-cutout/menu4.png" alt="Trứng và sữa"></span>
+                        <h5>Trứng và sữa</h5>
+                    </a>
+                </div>
+                <div class="eco-cat-item">
+                    <a href="./shop-grid.html?cat=do-uong" class="eco-cat eco-cat--peach">
+                        <span class="eco-cat__art"><img src="img/cat-cutout/menu5.png" alt="Thức uống dinh dưỡng"></span>
+                        <h5>Thức uống dinh dưỡng</h5>
+                    </a>
+                </div>
+                <div class="eco-cat-item">
+                    <a href="./shop-grid.html?cat=huu-co" class="eco-cat eco-cat--green">
+                        <span class="eco-cat__art"><img src="img/cat-cutout/menu6.png" alt="Thực phẩm hữu cơ"></span>
+                        <h5>Thực phẩm hữu cơ</h5>
+                    </a>
+                </div>
+                <div class="eco-cat-item">
+                    <a href="./shop-grid.html?cat=ngu-coc" class="eco-cat eco-cat--green">
+                        <span class="eco-cat__art"><img src="img/cat-cutout/menu7.png" alt="Ngũ cốc và hạt"></span>
+                        <h5>Ngũ cốc và hạt</h5>
+                    </a>
+                </div>
+                <div class="eco-cat-item">
+                    <a href="./shop-grid.html?cat=che-bien" class="eco-cat eco-cat--peach">
+                        <span class="eco-cat__art"><img src="img/cat-cutout/menu8.png" alt="Thực phẩm chế biến"></span>
+                        <h5>Thực phẩm chế biến</h5>
+                    </a>
+                </div>
+            </div>
+            <div class="row eco-badges">
+                <div class="col-lg-3 col-md-6">
+                    <div class="eco-badge">
+                        <span class="eco-dot eco-dot--green"></span>
+                        <div><h6>Organic</h6><p>Canh tác hữu cơ, không hóa chất</p></div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="eco-badge">
+                        <span class="eco-dot eco-dot--darkgreen"></span>
+                        <div><h6>VietGAP</h6><p>Đạt tiêu chuẩn nông nghiệp an toàn</p></div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="eco-badge">
+                        <span class="eco-dot eco-dot--peach"></span>
+                        <div><h6>Không nhựa</h6><p>Bao bì giấy, vải, tái sử dụng</p></div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="eco-badge">
+                        <span class="eco-dot eco-dot--brown"></span>
+                        <div><h6>Nông trại địa phương</h6><p>Ủng hộ nông dân Việt</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Categories Section End -->
+
+    <!-- Featured Products Begin -->
+    <section class="featured eco-seasonal spad">
+        <div class="container">
+            <div class="eco-section-head eco-section-head--stack">
+                <span class="eco-eyebrow">CHẤT LƯỢNG TỪ THIÊN NHIÊN</span>
+                <h2>Sản phẩm nổi bật</h2>
+            </div>
+            <div class="eco-filters" role="tablist">
+                <button type="button" class="is-active" data-filter="all">Tất cả</button>
+                <button type="button" data-filter="trai-cay">Trái cây</button>
+                <button type="button" data-filter="thit-hai-san">Thịt, cá, hải sản</button>
+            </div>
+            <div class="row" id="eco-featured"></div>
+        </div>
+    </section>
+    <!-- Featured Products End -->
+
+    <!-- Promo Banners Begin -->
+    <section class="eco-promo-wrap">
+        <div class="container">
+            <a href="#eco-fav" class="eco-promo eco-promo--hero">
+                <div>
+                    <span class="eco-eyebrow eco-eyebrow--light">Khuyến mãi</span>
+                    <h3>Khuyến mãi hot tuần này</h3>
+                    <span class="eco-promo__btn">Xem sản phẩm</span>
+                </div>
+            </a>
+        </div>
+    </section>
+    <!-- Promo Banners End -->
+
+    <!-- Favourite Products Begin -->
+    <section class="eco-fav-wrap spad" id="eco-fav">
+        <div class="container">
+            <div class="eco-section-head eco-section-head--stack">
+                <span class="eco-eyebrow">MỚI MỖI NGÀY</span>
+                <h2>Bạn có thể quan tâm</h2>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 col-md-6">
+                    <div class="eco-fav">
+                        <h4>Sản phẩm mới</h4>
+                        <a href="#" class="eco-fav__item"><span class="eco-fav__pic eco-product__pic--placeholder"></span><div><h6>Rau chân vịt</h6><span>25.000đ/bó</span></div></a>
+                        <a href="#" class="eco-fav__item"><span class="eco-fav__pic eco-product__pic--placeholder"></span><div><h6>Ớt chuông nhiều màu</h6><span>45.000đ/kg</span></div></a>
+                        <a href="#" class="eco-fav__item"><span class="eco-fav__pic eco-product__pic--placeholder"></span><div><h6>Bí hạt đậu hữu cơ</h6><span>95.000đ/kg</span></div></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="eco-fav">
+                        <h4>Bán chạy nhất</h4>
+                        <a href="#" class="eco-fav__item"><span class="eco-fav__pic eco-product__pic--placeholder"></span><div><h6>Bít tết bò Úc&nbsp;&nbsp;</h6>
+                      <span>259.000đ/kg</span></div></a>
+                        <a href="#" class="eco-fav__item"><span class="eco-fav__pic eco-product__pic--placeholder"></span><div><h6>Ba rọi heo rút sườn&nbsp;</h6>
+                      <span>139.000đ/kg</span></div></a>
+                        <a href="#" class="eco-fav__item"><span class="eco-fav__pic eco-product__pic--placeholder"></span><div><h6>Cá hồi phi lê</h6>
+                      <span>189.000đ/kg</span></div></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="eco-fav">
+                        <h4>Được đánh giá cao</h4>
+                        <a href="#" class="eco-fav__item"><span class="eco-fav__pic eco-product__pic--placeholder"></span><div><h6>Bí ngô non</h6>
+                      <span>37.000đ/kg</span></div></a>
+                        <a href="#" class="eco-fav__item"><span class="eco-fav__pic eco-product__pic--placeholder"></span><div><h6>Dừa tươi gọt tay</h6>
+                      <span>25.000đ/trái</span></div></a>
+                        <a href="#" class="eco-fav__item"><span class="eco-fav__pic eco-product__pic--placeholder"></span><div><h6>Cá hồi xông khói</h6>
+                      <span>279.000đ/250g</span></div></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Favourite Products End -->
+
+    <!-- News Begin -->
+    <section class="from-blog spad">
+        <div class="container">
+            <div class="eco-section-head eco-section-head--stack">
+                <span class="eco-eyebrow">GÓC SỐNG XANH</span>
+                <h2>Bài viết nổi bật</h2>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 col-md-4 col-sm-6">
+                    <div class="blog__item">
+                        <div class="blog__item__pic"><img src="img/blog/_ (17).jpeg"></div>
+                        <div class="blog__item__text">
+                            <ul><li><i class="fa fa-calendar-o"></i> 30/11/2026</li></ul>
+                            <h5><a href="#">5 lợi ích của việc ăn rau xanh mỗi ngày</a></h5>
+                            <p>Rau xanh cung cấp nhiều vitamin và khoáng chất cần thiết, giúp cơ thể khỏe mạnh hơn.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-6">
+                    <div class="blog__item">
+                        <div class="blog__item__pic"><img src="img/blog/_ (16).jpeg"></div>
+                        <div class="blog__item__text">
+                            <ul><li><i class="fa fa-calendar-o"></i> 28/11/2026</li></ul>
+                            <h5><a href="#">Bí quyết lựa chọn trái cây tươi ngon</a></h5>
+                            <p>Bỏ túi những mẹo đơn giản giúp bạn chọn được trái cây tươi ngon và chất lượng.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-6">
+                    <div class="blog__item">
+                        <div class="blog__item__pic"><img src="img/blog/5 Genius Vacuum Sealer Hacks to Save Time & Reduce Waste.jpeg"></div>
+                        <div class="blog__item__text">
+                            <ul><li><i class="fa fa-calendar-o"></i> 25/11/2026</li></ul>
+                            <h5><a href="#">Bảo quản thực phẩm đúng cách tại nhà</a></h5>
+                            <p>Giữ thực phẩm luôn tươi ngon và hạn chế lãng phí với những cách bảo quản hiệu quả.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- News End -->
+
+    <!-- Footer Section Begin -->
+    <footer class="footer eco-footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer__about">
+                        <div class="footer__about__logo" style="height:72px;display:flex;align-items:center;margin:0 0 4px;">
+                            <a href="./index.html" style="background:transparent;padding:0;border-radius:0;display:inline-block;"><img src="img/logo-eccomart.png" alt="eccomart" style="height:72px;width:auto;"></a>
+                        </div>
+                        <p class="eco-footer__tagline">Ecco Mart mang đến những sản phẩm tươi ngon, an toàn và chất lượng, đồng hành cùng gia đình bạn trong hành trình sống xanh.</p>
+                        <ul class="eco-footer__contact">
+                            <li><i class="fa fa-map-marker"></i> <span>Địa chỉ: TP. Hồ Chí Minh</span></li>
+                            <li><i class="fa fa-phone"></i> <span>Điện thoại: 1900 1234</span></li>
+                            <li><i class="fa fa-envelope"></i> <span>Email: eccomart@gmail.com</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-6">
+                    <div class="footer__widget">
+                        <h6>Thông tin cửa hàng</h6>
+                        <ul>
+                            <li><a href="#">Giới thiệu về Ecco Mart</a></li>
+                            <li><a href="#">Danh mục sản phẩm</a></li>
+                            <li><a href="#">Chính sách giao hàng</a></li>
+                            <li><a href="#">Chính sách đổi trả</a></li>
+                            <li><a href="#">Chính sách bảo mật</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-12">
+                    <div class="footer__widget">
+                        <h6>Đăng ký nhận tin</h6>
+                        <p class="eco-footer__text">Nhận thông tin về sản phẩm mới và ưu đãi hấp dẫn từ Ecco Mart.</p>
+                        <form action="#" class="eco-footer__form">
+                            <input type="email" placeholder="Nhập email của bạn">
+                            <button type="submit" class="site-btn">ĐĂNG KÝ</button>
+                        </form>
+                        <h6>Mạng xã hội</h6>
+                        <div class="footer__widget__social">
+                            <a href="#" aria-label="Facebook"><i class="fa fa-facebook"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fa fa-instagram"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fa fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="footer__copyright">
+                        <div class="footer__copyright__text"><p>© 2026 Ecco Mart. Copyright.</p>
+                        <p><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+  Thiết kế từ template <a href="https://colorlib.com" target="_blank">Colorlib</a>
+  <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --></p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Footer Section End -->
+
+    <!-- Js Plugins -->
+    <script src="js/jquery-3.3.1.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.nice-select.min.js"></script>
+    <script src="js/jquery-ui.min.js"></script>
+    <script src="js/jquery.slicknav.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/main.js"></script>
+        <script src="js/products.js"></script>
+    <script src="js/shop.js?v=4"></script>
+</body>
+
+</html>

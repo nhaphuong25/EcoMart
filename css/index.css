@@ -1,0 +1,584 @@
+/* Trang chủ eccomart: các khối nội dung mới */
+
+.eco-eyebrow {
+    display: inline-block;
+    color: var(--eco-green);
+    font-weight: 800;
+    font-size: 13px;
+    letter-spacing: 0.12em;
+    margin-bottom: 6px;
+}
+
+.eco-eyebrow--light {
+    color: #fff;
+    opacity: 0.9;
+}
+
+.eco-section-head--stack {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+}
+
+/* Ô ảnh tạm, chờ bạn thêm ảnh */
+.eco-product__pic--placeholder,
+.eco-cat__art--placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--eco-mint);
+    border: 2px dashed #b9d4ad;
+    color: var(--eco-muted);
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.eco-cat__art--placeholder {
+    width: 124px;
+    height: 124px;
+    margin: 0 auto 14px;
+    border-radius: 50%;
+}
+
+.from-blog .blog__item__pic {
+    height: auto;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    border-bottom: 2px dashed #b9d4ad;
+}
+
+.from-blog .blog__item__pic img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.blog__item__pic.eco-product__pic--placeholder {
+    height: 200px;
+    border-radius: 0;
+    border: 0;
+    border-bottom: 2px dashed #b9d4ad;
+}
+
+/* Bộ lọc sản phẩm */
+.eco-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 26px;
+}
+
+.eco-filters button {
+    border: 2px solid #d3e4c8;
+    background: #fff;
+    color: var(--eco-ink);
+    font-weight: 800;
+    border-radius: 999px;
+    padding: 9px 20px;
+}
+
+.eco-filters button.is-active,
+.eco-filters button:hover {
+    background: var(--eco-green);
+    border-color: var(--eco-green);
+    color: #fff;
+}
+
+/* Banner khuyến mãi */
+.eco-promo-wrap {
+    padding: 8px 0 48px;
+    background: #fff;
+}
+
+.eco-promo {
+    display: flex;
+    align-items: flex-end;
+    min-height: 220px;
+    border-radius: 22px;
+    padding: 32px;
+    margin-bottom: 24px;
+    color: #fff;
+}
+
+.eco-promo h3 {
+    color: #fff;
+    font-size: 36px;
+    font-weight: 900;
+    margin: 4px 0 14px;
+}
+
+.eco-promo--green { background: linear-gradient(135deg, #2f9a4d, var(--eco-green)); }
+.eco-promo--peach { background: linear-gradient(135deg, #f3b08f, #e07a5f); }
+
+/* Banner khuyến mãi lớn, nổi bật (một banner duy nhất) */
+.eco-promo--hero {
+    width: 100%;
+    min-height: 340px;
+    padding: 56px;
+    border-radius: 28px;
+    background: linear-gradient(120deg, #2f9a4d 0%, var(--eco-green) 55%, #e07a5f 100%);
+    box-shadow: 0 16px 36px rgba(47, 154, 77, .25);
+}
+
+.eco-promo--hero h3 {
+    font-size: 56px;
+    line-height: 1.1;
+    max-width: 780px;
+}
+
+.eco-promo__text {
+    font-size: 19px;
+    font-weight: 600;
+    margin: 0 0 22px;
+    opacity: .95;
+}
+
+.eco-promo:hover {
+    color: #fff;
+    text-decoration: none;
+    transform: translateY(-2px);
+}
+
+.eco-promo__btn {
+    display: inline-block;
+    background: #fff;
+    color: var(--eco-ink);
+    font-weight: 800;
+    padding: 9px 20px;
+    border-radius: 999px;
+}
+
+/* Sản phẩm được yêu thích */
+.eco-fav-wrap {
+    background: var(--eco-cream);
+    padding: 56px 0;
+}
+
+.eco-fav {
+    background: #fff;
+    border-radius: 20px;
+    padding: 24px;
+    margin-bottom: 24px;
+    height: calc(100% - 24px);
+    box-shadow: 0 6px 20px rgba(31, 58, 38, 0.06);
+}
+
+.eco-fav h4 {
+    font-size: 20px;
+    font-weight: 900;
+    color: var(--eco-ink);
+    margin: 0 0 14px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #eef3ea;
+}
+
+.eco-fav__item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 10px 0;
+    color: var(--eco-ink);
+}
+
+.eco-fav__item:hover {
+    color: var(--eco-green);
+    text-decoration: none;
+}
+
+.eco-fav__pic {
+    width: 60px;
+    height: 60px;
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+
+.eco-fav__item h6 {
+    font-size: 16px;
+    font-weight: 800;
+    margin: 0 0 2px;
+    color: inherit;
+}
+
+.eco-fav__item span {
+    color: var(--eco-green);
+    font-weight: 900;
+    font-size: 15px;
+}
+
+/* Tin tức */
+.from-blog {
+    background: #fff;
+}
+
+.from-blog .blog__item {
+    background: #fff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(31, 58, 38, 0.06);
+    margin-bottom: 24px;
+}
+
+.from-blog .blog__item__text {
+    padding: 20px;
+}
+
+/* Footer: đồng bộ với bản sáng */
+.eco-footer {
+    background: #eef6e8;
+    border-top: 4px solid var(--eco-green);
+    padding: 56px 0 0;
+    color: #3a4a3e;
+}
+
+.eco-footer h6 {
+    color: var(--eco-ink);
+    font-weight: 900;
+    font-size: 18px;
+    margin-bottom: 16px;
+}
+
+.eco-footer p,
+.eco-footer li,
+.eco-footer a {
+    color: #3a4a3e;
+}
+
+.eco-footer a:hover {
+    color: var(--eco-green);
+}
+
+.eco-footer__contact {
+    list-style: none;
+    padding: 0;
+}
+
+.eco-footer__contact li {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+.eco-footer__contact i {
+    color: var(--eco-green);
+    width: 18px;
+    margin-top: 4px;
+    text-align: center;
+}
+
+.eco-footer .footer__about__logo a {
+    display: inline-block;
+}
+
+.eco-footer .footer__about__logo img {
+    height: 64px;
+    width: auto;
+}
+
+.eco-footer .footer__widget ul {
+    list-style: none;
+    padding: 0;
+}
+
+.eco-footer .footer__widget li {
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.eco-footer__form {
+    display: flex;
+    background: #fff;
+    border-radius: 999px;
+    padding: 5px;
+    box-shadow: 0 4px 14px rgba(31, 58, 38, 0.08);
+    margin-bottom: 22px;
+}
+
+.eco-footer__form input {
+    flex: 1;
+    min-width: 0;
+    border: 0;
+    outline: none;
+    background: transparent;
+    padding: 0 14px;
+}
+
+.eco-footer__form .site-btn {
+    background: var(--eco-green);
+    color: #fff;
+    border: 0;
+    border-radius: 999px;
+    padding: 10px 20px;
+    font-weight: 800;
+}
+
+.eco-footer .footer__widget__social a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--eco-green);
+    color: #fff;
+    margin-right: 8px;
+}
+
+.eco-footer .footer__widget__social a:hover {
+    background: var(--eco-peach);
+    color: var(--eco-ink);
+}
+
+.eco-footer .footer__copyright {
+    margin-top: 40px;
+    border-top: 1px solid #d3e4c8;
+    padding: 20px 0 24px;
+}
+
+.eco-footer .footer__copyright__text p {
+    margin: 0 0 4px;
+    color: #5d6b60;
+    font-size: 14px;
+}
+
+/* Thanh menu theo nội dung mới */
+.eco-menu li a {
+    font-size: 15px;
+}
+
+@media (max-width: 767px) {
+    .eco-promo h3 {
+        font-size: 28px;
+    }
+    .eco-promo--hero {
+        min-height: 260px;
+        padding: 32px 24px;
+    }
+    .eco-promo--hero h3 {
+        font-size: 34px;
+    }
+}
+
+/* Chân trang: cột thông tin cửa hàng đủ rộng, không xuống dòng */
+.eco-footer .footer__widget li a {
+    white-space: nowrap;
+}
+
+/* Chân trang: logo không khung trắng, các cột đều nhau */
+.eco-footer .footer__about__logo a {
+    background: transparent !important;
+    padding: 0 !important;
+    border-radius: 0 !important;
+}
+
+.eco-footer .footer__about__logo img {
+    height: 72px !important;
+}
+
+.eco-footer .row > [class*="col-"] {
+    margin-bottom: 24px;
+}
+
+.eco-footer .footer__widget h6,
+.eco-footer .footer__about {
+    min-height: 0;
+}
+
+.eco-footer .footer__widget h6 {
+    white-space: nowrap;
+    font-size: 17px;
+    margin-bottom: 18px;
+}
+
+.eco-footer .footer__widget ul li {
+    margin-bottom: 12px;
+    line-height: 1.4;
+}
+
+.eco-footer .footer__widget ul li a {
+    white-space: nowrap;
+}
+
+/* Chân trang: các cột thẳng hàng theo đầu cột */
+.eco-footer .footer__about,
+.eco-footer .footer__widget {
+    padding-top: 0;
+}
+
+.eco-footer .footer__widget h6 {
+    height: 72px;
+    display: flex;
+    align-items: center;
+    margin: 0 0 12px;
+    white-space: normal;
+    line-height: 1.2;
+}
+
+.eco-footer .footer__widget ul,
+.eco-footer .footer__widget .eco-footer__text,
+.eco-footer .footer__widget .eco-footer__form {
+    margin-top: 0;
+}
+
+.eco-footer__contact li {
+    font-size: 16px;
+    margin-bottom: 14px;
+}
+
+.eco-footer__contact li i {
+    margin-top: 3px;
+}
+
+/* Danh mục hiển thị: 4 thẻ cùng kích thước, minh họa cùng khung, thẳng hàng */
+@media (min-width: 992px) {
+    .eco-categories .eco-cat-grid > div {
+        flex: 0 0 25%;
+        max-width: 25%;
+    }
+}
+
+.eco-categories .eco-cat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+    padding: 24px 14px 26px;
+    margin-bottom: 20px;
+}
+
+.eco-categories .eco-cat__art,
+.eco-categories .eco-cat__art--placeholder {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    width: 140px;
+    height: 140px;
+    margin: 0 auto 16px;
+    border-radius: 50%;
+}
+
+.eco-categories .eco-cat__art::before {
+    content: '';
+    display: block;
+    position: absolute;
+    inset: 0;
+    background: url('../img/cat-icons/leaf-green.svg') center / contain no-repeat;
+}
+
+.eco-categories .eco-cat--peach .eco-cat__art::before {
+    background-image: url('../img/cat-icons/leaf-peach.svg');
+}
+
+.eco-categories .eco-cat__art img {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    filter: none;
+    object-fit: contain;
+}
+
+.eco-categories .eco-cat:hover .eco-cat__art img {
+    transform: none;
+}
+
+.eco-categories .eco-cat__art--placeholder {
+    width: 140px;
+    height: 140px;
+    margin: 0 auto 16px;
+}
+
+.eco-categories .eco-cat h5 {
+    margin: auto 0 0;
+    text-align: center;
+    font-size: 17px;
+}
+
+/* Danh mục hiển thị: slider kéo qua lại, 4 thẻ/màn hình, 8 danh mục */
+.eco-cat-slider .owl-stage {
+    display: flex;
+}
+
+.eco-cat-slider .owl-item {
+    display: flex;
+}
+
+.eco-cat-item {
+    flex: 1;
+    padding: 0 10px;
+    height: 100%;
+}
+
+.eco-cat-slider .eco-cat {
+    margin-bottom: 0;
+    height: 100%;
+}
+
+.eco-cat-slider .owl-stage-outer {
+    padding: 4px 0 8px;
+}
+
+.eco-cat-slider.owl-carousel .owl-nav {
+    margin-top: 0;
+}
+
+
+
+
+/* Hiệu ứng gạch chân menu khi rê chuột */
+.eco-menu ul li a {
+    position: relative;
+    text-decoration: none;
+}
+
+.eco-menu ul li a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0;
+    height: 2px;
+    background-color: #4CAF50;
+    transition: width 0.3s ease;
+}
+
+.eco-menu ul li a:hover::after {
+    width: 100%;
+}
+
+
+/* Gạch chân tiêu đề DANH MỤC SẢN PHẨM khi hover */
+.hero__categories__all {
+    cursor: pointer;
+}
+
+.hero__categories__all span {
+    display: inline-block;
+    position: relative;
+}
+
+.hero__categories__all span::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 100%;
+    height: 2px;
+    background-color: #ffffff;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+}
+
+.hero__categories__all:hover span::after {
+    transform: scaleX(1);
+}
+
+
+

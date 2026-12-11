@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="bag" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f7a25a"/><stop offset="0.45" stop-color="#ffc27a"/><stop offset="1" stop-color="#e07c33"/></linearGradient>
+    <radialGradient id="nut" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#f3d19a"/><stop offset="1" stop-color="#b57a3a"/></radialGradient>
+    <radialGradient id="sh" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#000" stop-opacity="0.35"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+  </defs>
+  <ellipse cx="100" cy="180" rx="84" ry="11" fill="url(#sh)"/>
+  <path d="M40 36 L160 36 L166 170 Q166 180 156 180 L44 180 Q34 180 34 170 Z" fill="url(#bag)"/>
+  <path d="M34 60 L166 60" stroke="#c4602a" stroke-width="2" opacity="0.5"/>
+  <path d="M40 36 L160 36 L162 44 L38 44 Z" fill="#fff" opacity="0.25"/>
+  <path d="M52 46 L56 170" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity="0.45"/>
+  <rect x="50" y="78" width="100" height="58" rx="8" fill="#fff" opacity="0.9"/>
+  <text x="100" y="104" text-anchor="middle" font-family="Nunito, Arial, sans-serif" font-weight="900" font-size="18" fill="#1f7a3d">HEALTHY</text>
+  <text x="100" y="124" text-anchor="middle" font-family="Nunito, Arial, sans-serif" font-weight="800" font-size="12" fill="#e07c33">ngũ cốc hạt</text>
+  <g>
+    <ellipse cx="158" cy="168" rx="22" ry="14" fill="url(#nut)"/>
+    <ellipse cx="150" cy="158" rx="12" ry="8" fill="url(#nut)"/>
+    <ellipse cx="170" cy="156" rx="10" ry="7" fill="url(#nut)"/>
+    <ellipse cx="146" cy="170" rx="8" ry="5" fill="#f3d19a" opacity="0.8"/>
+  </g>
+</svg>

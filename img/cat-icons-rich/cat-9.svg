@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="bottle" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7fd0c4"/><stop offset="0.35" stop-color="#c6f2ea"/><stop offset="0.6" stop-color="#4fb3a5"/><stop offset="1" stop-color="#1f7f74"/></linearGradient>
+    <linearGradient id="soap" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e5ece8"/></linearGradient>
+    <radialGradient id="sh" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#000" stop-opacity="0.35"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+  </defs>
+  <ellipse cx="100" cy="182" rx="84" ry="11" fill="url(#sh)"/>
+  <rect x="84" y="62" width="14" height="22" rx="3" fill="#ffffff" stroke="#cfd9d5" stroke-width="1.5"/>
+  <rect x="72" y="50" width="38" height="14" rx="4" fill="#e9efec"/>
+  <rect x="76" y="82" width="44" height="18" rx="5" fill="url(#bottle)"/>
+  <path d="M60 100 Q60 96 66 96 L114 96 Q120 96 120 102 L122 170 Q122 180 112 180 L68 180 Q58 180 58 170 Z" fill="url(#bottle)"/>
+  <path d="M68 110 L70 166" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+  <rect x="66" y="128" width="48" height="26" rx="4" fill="#fff" opacity="0.85"/>
+  <path d="M74 138 H106 M74 146 H96" stroke="#1f7a3d" stroke-width="3" stroke-linecap="round"/>
+  <path d="M130 150 C130 138 146 132 166 134 C180 136 184 150 176 160 C170 168 150 170 138 166 C132 164 130 158 130 150 Z" fill="url(#soap)" stroke="#d6e0db" stroke-width="1.5"/>
+  <path d="M142 146 C150 142 160 142 168 146" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M160 52 C146 66 146 86 160 96 C174 86 174 66 160 52 Z" fill="#3fae3f"/>
+  <path d="M160 58 L160 94" stroke="#1f7a3d" stroke-width="2"/>
+</svg>

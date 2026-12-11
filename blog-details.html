@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="zxx">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Siêu thị eccomart - rau củ, trái cây, thực phẩm tươi sạch mỗi ngày">
+    <meta name="keywords" content="eccomart, siêu thị, thực phẩm tươi, rau củ, trái cây">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>eccomart - Siêu thị trực tuyến</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Css Styles -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" type="text/css">
+    <link rel="stylesheet" href="css/font-awesome.min.css" type="text/css">
+    <link rel="stylesheet" href="css/elegant-icons.css" type="text/css">
+    <link rel="stylesheet" href="css/nice-select.css" type="text/css">
+    <link rel="stylesheet" href="css/jquery-ui.min.css" type="text/css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css" type="text/css">
+    <link rel="stylesheet" href="css/slicknav.min.css" type="text/css">
+    <link rel="stylesheet" href="css/style.css" type="text/css">
+    <link rel="stylesheet" href="css/eccomart.css" type="text/css">
+    <link rel="stylesheet" href="css/index.css" type="text/css">
+    <link rel="stylesheet" href="css/ogani-theme.css" type="text/css">
+</head>
+
+<body>
+    <!-- Page Preloder -->
+    <div id="preloder">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Humberger Begin -->
+    <div class="humberger__menu__overlay"></div>
+    <div class="humberger__menu__wrapper">
+        <div class="humberger__menu__logo">
+            <a href="./index.html"><img src="img/logo-eccomart.png" alt="eccomart"></a>
+        </div>
+        <div class="humberger__menu__cart">
+            <ul>
+                <li><a href="#"><i class="fa fa-heart"></i> <span>0</span></a></li>
+                <li><a href="./shoping-cart.html"><i class="fa fa-shopping-bag"></i> <span data-cart-count>0</span></a></li>
+            </ul>
+            <div class="header__cart__price">Tạm tính: <span data-cart-total>0đ</span></div>
+        </div>
+        <div class="humberger__menu__widget">
+            <div class="header__top__right__auth">
+                <a href="#"><i class="fa fa-user"></i> Đăng nhập</a>
+            </div>
+        </div>
+        <nav class="humberger__menu__nav mobile-menu">
+            <ul>
+                <li class="active"><a href="./index.html">Trang chủ</a></li>
+                <li><a href="./shop-grid.html">Sản phẩm</a></li>
+                <li><a href="./shop-grid.html">Danh mục</a></li>
+                <li><a href="./blog.html">Tin tức</a></li>
+                <li><a href="./contact.html">Liên hệ</a></li>
+            </ul>
+        </nav>
+        <div class="humberger__menu__contact">
+            <ul>
+                <li><i class="fa fa-envelope"></i> eccomart@gmail.com</li>
+                <li>Giao hàng tận nơi · Đóng gói thân thiện môi trường</li>
+            </ul>
+        </div>
+    </div>
+    <!-- Humberger End -->
+
+    <!-- Header Section Begin -->
+    <header class="header">
+        <div class="eco-topbar">Giao hàng tận nơi · Đóng gói bằng túi giấy thân thiện môi trường</div>
+        <div class="container">
+            <div class="row header__main">
+                <div class="col-lg-3 col-md-6 col-6">
+                    <div class="header__logo">
+                        <a href="./index.html"><img src="img/logo-eccomart.png" alt="eccomart"></a>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-12 order-3 order-md-2">
+                    <form action="#" class="eco-search">
+                        <input type="text" placeholder="Tìm rau củ, trái cây, đồ dùng xanh...">
+                        <button type="submit" class="site-btn">Tìm</button>
+                    </form>
+                </div>
+                <div class="col-lg-3 col-md-6 col-6 order-2 order-md-3">
+                    <div class="eco-header-actions">
+                        <a href="#" class="eco-login"><i class="fa fa-user-o"></i> Đăng nhập</a>
+                        <a href="./shoping-cart.html" class="eco-cart"><i class="fa fa-shopping-bag"></i> Giỏ hàng (<span data-cart-count>0</span>)</a>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-12">
+                    <nav class="header__menu eco-menu">
+                        <ul>
+                            <li class="active"><a href="./index.html">Trang chủ</a></li>
+							<li><a href="./blog-details.html">Giới thiệu</a></li>
+                            <li><a href="./shop-grid.html">Sản phẩm</a></li>
+                            <li><a href="./blog.html">Bài viết</a></li>
+                            <li><a href="./contact.html">Liên hệ</a></li>
+
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+            <div class="humberger__open">
+                <i class="fa fa-bars"></i>
+            </div>
+        </div>
+    </header>
+    <!-- Header Section End -->
+    <!-- Header Section End -->
+
+    <!-- Blog Details Hero Begin -->
+    <section class="blog-details-hero set-bg" data-setbg="img/blog/details/details-hero.jpg">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="blog__details__hero__text">
+                        <h2>Bảo quản rau củ tươi lâu hơn trong tủ lạnh</h2>
+                        <ul>
+                            <li>Đăng bởi Ecco Mart</li>
+                            <li>[ngày đăng]</li>
+                            <li>8 bình luận</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Blog Details Hero End -->
+
+    <!-- Blog Details Section Begin -->
+    <section class="blog-details spad">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-5 order-md-1 order-2">
+                    <div class="blog__sidebar">
+                        <div class="blog__sidebar__search">
+                            <form action="#">
+                                <input type="text" placeholder="Tìm bài viết...">
+                                <button type="submit"><span class="icon_search"></span></button>
+                            </form>
+                        </div>
+                        <div class="blog__sidebar__item">
+                            <h4>Danh mục bài viết</h4>
+                            <ul>
+                                <li><a href="#">Tất cả</a></li>
+                                <li><a href="#">Mẹo bếp (20)</a></li>
+                                <li><a href="#">Dinh dưỡng (5)</a></li>
+                                <li><a href="#">Sống xanh (9)</a></li>
+                                <li><a href="#">Nông trại (10)</a></li>
+                            </ul>
+                        </div>
+                        <div class="blog__sidebar__item">
+                            <h4>Bài viết mới</h4>
+                            <div class="blog__sidebar__recent">
+                                <a href="#" class="blog__sidebar__recent__item">
+                                    <div class="blog__sidebar__recent__item__pic">
+                                        <img src="img/blog/sidebar/sr-1.jpg" alt="">
+                                    </div>
+                                    <div class="blog__sidebar__recent__item__text">
+                                        <h6>Cách bảo quản rau củ<br /> giữ tươi lâu hơn</h6>
+                                        <span>[ngày đăng]</span>
+                                    </div>
+                                </a>
+                                <a href="#" class="blog__sidebar__recent__item">
+                                    <div class="blog__sidebar__recent__item__pic">
+                                        <img src="img/blog/sidebar/sr-2.jpg" alt="">
+                                    </div>
+                                    <div class="blog__sidebar__recent__item__text">
+                                        <h6>Bữa cơm gia đình<br /> cân bằng hơn</h6>
+                                        <span>[ngày đăng]</span>
+                                    </div>
+                                </a>
+                                <a href="#" class="blog__sidebar__recent__item">
+                                    <div class="blog__sidebar__recent__item__pic">
+                                        <img src="img/blog/sidebar/sr-3.jpg" alt="">
+                                    </div>
+                                    <div class="blog__sidebar__recent__item__text">
+                                        <h6>Đi chợ nông sản<br /> mua đúng cách</h6>
+                                        <span>[ngày đăng]</span>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="blog__sidebar__item">
+                            <h4>Từ khóa</h4>
+                            <div class="blog__sidebar__item__tags">
+                                <a href="#">Trái cây</a>
+                                <a href="#">Sống xanh</a>
+                                <a href="#">Rau củ</a>
+                                <a href="#">Nông sản</a>
+                                <a href="#">Thực phẩm sạch</a>
+                                <a href="#">Lối sống xanh</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-8 col-md-7 order-md-1 order-1">
+                    <div class="blog__details__text">
+                        <img src="img/blog/details/details-pic.jpg" alt="">
+						<!--BÀI VIẾT VỀ TRANG GIỚI THIỆU  -->
+                        <p>Rau củ và trái cây giữ được độ tươi lâu hơn khi được bảo quản đúng cách. Bài viết này gợi ý vài thói quen đơn giản khi đi chợ và cất trữ trong gia đình.</p>
+                        <h3>Chọn nguyên liệu tươi ngay từ đầu</h3>
+                        <p>Quan sát màu sắc, độ căng và phần cuống của từng loại. Nên mua vừa đủ dùng trong vài ngày để hạn chế bỏ đi.</p>
+                        <p>[Nội dung mẫu, thay bằng nội dung bài viết thật trước khi đăng.]</p>
+                    </div>
+                    <div class="blog__details__content">
+                        <div class="row">
+                            <div class="col-lg-6">
+                                <div class="blog__details__author">
+                                    <div class="blog__details__author__pic">
+                                        <img src="img/blog/details/details-author.jpg" alt="">
+                                    </div>
+                                    <div class="blog__details__author__text">
+                                        <h6>Ecco Mart</h6>
+                                        <span>Biên tập viên</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+                                <div class="blog__details__widget">
+                                    <ul>
+                                        <li><span>Danh mục:</span> Mẹo bếp</li>
+                                        <li><span>Thẻ:</span> Rau củ, Nấu ăn, Thực phẩm sạch, Sống xanh</li>
+                                    </ul>
+                                    <div class="blog__details__social">
+                                        <a href="#"><i class="fa fa-facebook"></i></a>
+                                        <a href="#"><i class="fa fa-twitter"></i></a>
+                                        <a href="#"><i class="fa fa-google-plus"></i></a>
+                                        <a href="#"><i class="fa fa-linkedin"></i></a>
+                                        <a href="#"><i class="fa fa-envelope"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Blog Details Section End -->
+
+    <!-- Related Blog Section Begin -->
+    <section class="related-blog spad">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="section-title related-blog-title">
+                        <h2>Bài viết liên quan</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 col-md-4 col-sm-6">
+                    <div class="blog__item">
+                        <div class="blog__item__pic">
+                            <img src="img/blog/blog-1.jpg" alt="">
+                        </div>
+                        <div class="blog__item__text">
+                            <ul>
+                                <li><i class="fa fa-calendar-o"></i> [ngày đăng]</li>
+                                <li><i class="fa fa-comment-o"></i> 5</li>
+                            </ul>
+                            <h5><a href="#">Mẹo nấu ăn đơn giản hơn</a></h5>
+                            <p>Gợi ý ngắn gọn giúp bạn chuẩn bị bữa ăn từ nguyên liệu tươi mỗi ngày. </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-6">
+                    <div class="blog__item">
+                        <div class="blog__item__pic">
+                            <img src="img/blog/blog-2.jpg" alt="">
+                        </div>
+                        <div class="blog__item__text">
+                            <ul>
+                                <li><i class="fa fa-calendar-o"></i> [ngày đăng]</li>
+                                <li><i class="fa fa-comment-o"></i> 5</li>
+                            </ul>
+                            <h5><a href="#">6 cách chuẩn bị bữa sáng nhanh gọn</a></h5>
+                            <p>Gợi ý ngắn gọn giúp bạn chuẩn bị bữa ăn từ nguyên liệu tươi mỗi ngày. </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-6">
+                    <div class="blog__item">
+                        <div class="blog__item__pic">
+                            <img src="img/blog/blog-3.jpg" alt="">
+                        </div>
+                        <div class="blog__item__text">
+                            <ul>
+                                <li><i class="fa fa-calendar-o"></i> [ngày đăng]</li>
+                                <li><i class="fa fa-comment-o"></i> 5</li>
+                            </ul>
+                            <h5><a href="#">Tham quan nông trại sạch</a></h5>
+                            <p>Gợi ý ngắn gọn giúp bạn chuẩn bị bữa ăn từ nguyên liệu tươi mỗi ngày. </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Related Blog Section End -->
+
+    <!-- Footer Section Begin -->
+    <footer class="footer eco-footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer__about">
+                        <div class="footer__about__logo" style="height:72px;display:flex;align-items:center;margin:0 0 4px;">
+                            <a href="./index.html" style="background:transparent;padding:0;border-radius:0;display:inline-block;"><img src="img/logo-eccomart.png" alt="eccomart" style="height:72px;width:auto;"></a>
+                        </div>
+                        <p class="eco-footer__tagline">Ecco Mart mang đến những sản phẩm tươi ngon, an toàn và chất lượng, đồng hành cùng gia đình bạn trong hành trình sống xanh.</p>
+                        <ul class="eco-footer__contact">
+                            <li><i class="fa fa-map-marker"></i> <span>Địa chỉ: TP. Hồ Chí Minh</span></li>
+                            <li><i class="fa fa-phone"></i> <span>Điện thoại: 1900 1234</span></li>
+                            <li><i class="fa fa-envelope"></i> <span>Email: eccomart@gmail.com</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-6">
+                    <div class="footer__widget">
+                        <h6>Thông tin cửa hàng</h6>
+                        <ul>
+                            <li><a href="#">Giới thiệu về Ecco Mart</a></li>
+                            <li><a href="#">Danh mục sản phẩm</a></li>
+                            <li><a href="#">Chính sách giao hàng</a></li>
+                            <li><a href="#">Chính sách đổi trả</a></li>
+                            <li><a href="#">Chính sách bảo mật</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-12">
+                    <div class="footer__widget">
+                        <h6>Đăng ký nhận tin</h6>
+                        <p class="eco-footer__text">Nhận thông tin về sản phẩm mới và ưu đãi hấp dẫn từ Ecco Mart.</p>
+                        <form action="#" class="eco-footer__form">
+                            <input type="email" placeholder="Nhập email của bạn">
+                            <button type="submit" class="site-btn">ĐĂNG KÝ</button>
+                        </form>
+                        <h6>Mạng xã hội</h6>
+                        <div class="footer__widget__social">
+                            <a href="#" aria-label="Facebook"><i class="fa fa-facebook"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fa fa-instagram"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fa fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="footer__copyright">
+                        <div class="footer__copyright__text"><p>© 2026 Ecco Mart. Copyright.</p>
+                        <p><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+  Thiết kế từ template <a href="https://colorlib.com" target="_blank">Colorlib</a>
+  <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --></p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Footer Section End -->
+
+    <!-- Js Plugins -->
+    <script src="js/jquery-3.3.1.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.nice-select.min.js"></script>
+    <script src="js/jquery-ui.min.js"></script>
+    <script src="js/jquery.slicknav.js"></script>
+    <script src="js/mixitup.min.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/main.js"></script>
+
+
+
+    <script src="js/products.js"></script>
+    <script src="js/shop.js?v=4"></script>
+</body>
+
+	
+<script>
+const blogPosts = {
+    breakfast: {
+        title: "6 cách chuẩn bị bữa sáng nhanh gọn",
+        date: "10/12/2026",
+        comments: "5 bình luận",
+        image: "img/blog/blog-2.jpg",
+        content: `
+			<p>Bữa sáng là bữa ăn quan trọng, giúp bổ sung năng lượng và duy trì sự tập trung cho một ngày học tập, làm việc hiệu quả. Tuy nhiên, với lịch trình bận rộn, không phải ai cũng có đủ thời gian chuẩn bị một bữa ăn đầy đủ. Dưới đây là 6 bí quyết giúp bạn chuẩn bị bữa sáng nhanh chóng, tiện lợi và vẫn đảm bảo sự đa dạng dinh dưỡng.</p>
+
+			<h3>1. Chủ động chuẩn bị nguyên liệu từ tối hôm trước</h3>
+			<p>Hãy dành một chút thời gian vào buổi tối để sơ chế rau củ, rửa sạch trái cây và phân chia nguyên liệu vào các hộp bảo quản phù hợp. Bạn cũng có thể chuẩn bị trước những thành phần cần thiết cho món ăn sáng hôm sau. Cách làm này giúp tiết kiệm thời gian, hạn chế sự vội vàng và giúp việc chuẩn bị bữa sáng trở nên thuận tiện hơn.</p>
+
+			<h3>2. Ưu tiên những món ăn đơn giản, dễ chế biến</h3>
+			<p>Những món ăn có cách chế biến nhanh gọn là lựa chọn phù hợp cho buổi sáng bận rộn. Bánh mì trứng, sandwich, yến mạch, sữa chua kết hợp trái cây hoặc salad rau củ đều là những gợi ý đáng thử. Hãy ưu tiên các món ăn dễ chuẩn bị, có nguyên liệu dễ tìm và phù hợp với khẩu vị của gia đình.</p>
+
+			<h3>3. Kết hợp đa dạng rau củ và trái cây</h3>
+			<p>Rau củ và trái cây giúp bổ sung vitamin, khoáng chất và chất xơ cho khẩu phần ăn hằng ngày. Bạn có thể lựa chọn cà rốt, cà chua, dưa leo, chuối, táo hoặc cam để kết hợp trong thực đơn buổi sáng. Những nguyên liệu này có thể được sử dụng để làm salad, sinh tố, nước ép hoặc ăn kèm với bánh mì, sữa chua.</p>
+
+			<h3>4. Lên thực đơn bữa sáng theo từng ngày</h3>
+			<p>Xây dựng thực đơn trước cho cả tuần giúp bạn chủ động hơn trong việc mua sắm và chuẩn bị nguyên liệu. Hãy lập danh sách các món ăn dự kiến cho từng ngày, cân đối giữa các nhóm thực phẩm và thường xuyên thay đổi cách chế biến. Điều này không chỉ giúp tiết kiệm thời gian mà còn hạn chế sự nhàm chán trong bữa ăn.</p>
+
+			<h3>5. Bảo quản thực phẩm đúng cách</h3>
+			<p>Để duy trì chất lượng và độ tươi ngon của nguyên liệu, bạn nên phân loại thực phẩm trước khi bảo quản. Rau củ và trái cây cần được đặt trong túi hoặc hộp chuyên dụng, bảo quản ở nhiệt độ phù hợp. Đối với thực phẩm cần giữ lạnh, hãy sử dụng ngăn mát tủ lạnh và kiểm tra tình trạng nguyên liệu trước khi chế biến.</p>
+
+			<h3>6. Ưu tiên lựa chọn nguyên liệu tươi ngon, rõ nguồn gốc</h3>
+			<p>Chất lượng nguyên liệu là yếu tố quan trọng góp phần tạo nên một bữa sáng ngon và an toàn. Khi mua sắm, hãy ưu tiên rau củ, trái cây tươi, có nguồn gốc xuất xứ rõ ràng và được bảo quản đúng cách. Lựa chọn nhà cung cấp uy tín cũng giúp bạn an tâm hơn khi chuẩn bị những bữa ăn hằng ngày cho gia đình.</p>
+
+			<h3>Kết luận</h3>
+			<p>Một bữa sáng chất lượng không nhất thiết phải cầu kỳ hay tốn nhiều thời gian. Chỉ với một chút kế hoạch, sự chủ động trong khâu chuẩn bị và lựa chọn nguyên liệu phù hợp, bạn hoàn toàn có thể xây dựng thói quen ăn sáng tiện lợi và khoa học. Hãy cùng Ecco Mart bắt đầu ngày mới với những nguyên liệu tươi ngon và những bữa ăn đầy cảm hứng!</p>
+        `
+    },
+	
+// BÀI VIẾT VỀ --- THAM QUAN NÔNG TRẠI SẠCH
+	
+    farm: {
+        title: "Tham quan nông trại sạch",
+        date: "10/12/2026",
+        comments: "5 bình luận",
+        image: "img/blog/blog-3.jpg",
+        content: `
+			
+            <p>Nông trại sạch là nơi áp dụng các phương pháp canh tác phù hợp nhằm tạo ra nguồn nông sản chất lượng.</p>
+
+            <h3>Khám phá quy trình trồng trọt</h3>
+            <p>Tìm hiểu cách gieo trồng, chăm sóc và thu hoạch rau củ tại nông trại.</p>
+
+            <h3>Lựa chọn nông sản an toàn</h3>
+            <p>Ưu tiên sản phẩm có thông tin nguồn gốc và quy trình sản xuất rõ ràng.</p>
+        `
+    },
+
+// BÀI VIẾT VỀ --- MẸO NẤU ĂN ĐƠN GIẢN HƠN	
+    cooking: {
+        title: "Mẹo nấu ăn đơn giản hơn",
+        date: "10/12/2026",
+        comments: "5 bình luận",
+        image: "img/blog/blog-1.jpg",
+        content: `
+            <p>Một vài mẹo nhỏ trong căn bếp có thể giúp việc nấu ăn trở nên thuận tiện hơn.</p>
+
+            <h3>Chuẩn bị nguyên liệu trước khi nấu</h3>
+            <p>Rửa sạch và sơ chế các nguyên liệu để quá trình nấu ăn nhanh chóng hơn.</p>
+
+            <h3>Sắp xếp căn bếp gọn gàng</h3>
+            <p>Đặt các dụng cụ thường xuyên sử dụng ở vị trí dễ lấy.</p>
+        `
+    },
+	
+// BÀI VIẾT VỀ --- BÍ QUYẾT TCHỌN TRÁI CÂY THEO MÙA
+	seasonalFruit: {
+		title: "Bí quyết chọn trái cây theo mùa",
+		date: "11/12/2026",
+		comments: "5 bình luận",
+		image: "img/blog/blog-fruit.jpg",
+		content: `
+			 <p>Trái cây theo mùa thường có hương vị đặc trưng và đa dạng lựa chọn. Việc tìm hiểu mùa vụ của từng loại trái cây sẽ giúp bạn chủ động hơn khi mua sắm và lựa chọn nguyên liệu phù hợp cho gia đình.</p>
+
+		`
+	},
+	
+	
+// BÀI VIẾT VỀ --- BẢO QUẢN RAU CỦ TƯƠI LÂU HƠN TRONG TỦ LẠNH
+
+	storage: {
+		title: "Bảo quản rau củ tươi lâu hơn trong tủ lạnh",
+		date: "11/12/2026",
+		comments: "5 bình luận",
+		image: "img/blog/blog-4.jpg",
+		content: `
+			<p>Rau củ là nhóm thực phẩm quen thuộc trong mỗi bữa ăn gia đình. Tuy nhiên, nếu không được bảo quản đúng cách, rau củ có thể nhanh mất độ tươi ngon và chất lượng. Chỉ với một vài thói quen đơn giản, bạn có thể giữ nguyên liệu tươi lâu hơn và hạn chế lãng phí thực phẩm.</p>
+
+			<h3>1. Phân loại rau củ trước khi bảo quản</h3>
+			<p>Mỗi loại rau củ có đặc điểm bảo quản khác nhau. Bạn nên phân loại rau ăn lá, củ quả và các loại trái cây trước khi cho vào tủ lạnh. Không nên để tất cả thực phẩm chung trong một túi vì có thể khiến chúng nhanh bị dập hoặc ảnh hưởng đến chất lượng của nhau.</p>
+
+			<h3>2. Làm sạch và sơ chế đúng cách</h3>
+			<p>Loại bỏ những phần lá úa, củ bị dập hoặc hư hỏng trước khi bảo quản. Đối với rau củ chưa sử dụng ngay, nên hạn chế rửa trước khi cất vào tủ lạnh để tránh độ ẩm dư thừa. Nếu đã rửa, cần để ráo nước hoàn toàn trước khi cho vào hộp hoặc túi bảo quản.</p>
+
+			<h3>3. Sử dụng hộp và túi bảo quản phù hợp</h3>
+			<p>Hộp đựng thực phẩm có nắp hoặc túi bảo quản chuyên dụng giúp hạn chế rau củ tiếp xúc trực tiếp với không khí trong tủ lạnh. Bạn có thể lót thêm giấy thấm phù hợp với một số loại rau ăn lá để kiểm soát độ ẩm. Tuy nhiên, cần kiểm tra và thay giấy khi bị ẩm.</p>
+
+			<h3>4. Điều chỉnh vị trí bảo quản trong tủ lạnh</h3>
+			<p>Ngăn chuyên dụng dành cho rau củ thường là vị trí phù hợp để bảo quản các loại rau và củ quả. Hãy sắp xếp thực phẩm gọn gàng, tránh nhồi nhét quá nhiều để không khí lạnh có thể lưu thông. Đồng thời, nên kiểm tra nhiệt độ tủ lạnh theo hướng dẫn của nhà sản xuất.</p>
+
+			<h3>5. Không bảo quản tất cả rau củ theo cùng một cách</h3>
+			<p>Một số loại củ như khoai tây, hành và tỏi thường phù hợp với nơi khô ráo, thoáng mát hơn là ngăn mát tủ lạnh. Trong khi đó, các loại rau ăn lá thường cần được giữ lạnh và kiểm soát độ ẩm. Vì vậy, hãy tìm hiểu đặc điểm của từng loại thực phẩm trước khi bảo quản.</p>
+
+			<h3>6. Kiểm tra thực phẩm thường xuyên</h3>
+			<p>Nên kiểm tra rau củ định kỳ, loại bỏ những phần đã hư hỏng và ưu tiên sử dụng nguyên liệu đã bảo quản lâu hơn. Việc sắp xếp thực phẩm theo nguyên tắc mua trước dùng trước cũng giúp bạn hạn chế tình trạng quên thực phẩm trong tủ lạnh.</p>
+
+			<h3>Kết luận</h3>
+			<p>Bảo quản rau củ đúng cách không chỉ giúp duy trì độ tươi ngon mà còn góp phần tiết kiệm chi phí và giảm lãng phí thực phẩm. Hãy hình thành thói quen phân loại, sắp xếp và kiểm tra nguyên liệu thường xuyên để căn bếp gia đình luôn có những thực phẩm chất lượng. Ecco Mart đồng hành cùng bạn trong hành trình lựa chọn và bảo quản thực phẩm tươi ngon mỗi ngày!</p>
+		`
+	},
+
+	
+// BÀI VIẾT VỀ --- MẸO CHỌN TRỨNG TƯƠI
+
+	eggs: {
+		title: "Mẹo chọn trứng tươi",
+		date: "11/12/2026",
+		comments: "5 bình luận",
+		image: "img/blog/blog-6.jpg",
+		content: `
+			<p>Trứng là thực phẩm quen thuộc trong bữa ăn hằng ngày nhờ tính tiện lợi và có thể chế biến thành nhiều món ăn khác nhau. Tuy nhiên, để lựa chọn được trứng tươi và đảm bảo chất lượng, người tiêu dùng cần chú ý một số đặc điểm khi mua sắm. Dưới đây là 6 mẹo đơn giản giúp bạn chọn trứng phù hợp.</p>
+
+			<h3>1. Quan sát hình dáng và vỏ trứng</h3>
+			<p>Nên ưu tiên những quả trứng có hình dáng nguyên vẹn, không bị nứt, vỡ hoặc biến dạng. Vỏ trứng cần sạch, không có dấu hiệu rò rỉ hay bám bẩn bất thường. Tránh lựa chọn những quả có lớp vỏ bị hư hỏng vì có thể ảnh hưởng đến chất lượng bên trong.</p>
+
+			<h3>2. Kiểm tra bề mặt vỏ trứng</h3>
+			<p>Quan sát bề mặt vỏ để phát hiện các vết nứt nhỏ hoặc dấu hiệu bất thường. Không nên chỉ dựa vào độ bóng hay màu sắc của vỏ để đánh giá trứng tươi, bởi đặc điểm này có thể khác nhau tùy loại trứng.</p>
+
+			<h3>3. Kiểm tra thông tin trên bao bì</h3>
+			<p>Khi mua trứng đóng hộp, hãy chú ý ngày sản xuất, hạn sử dụng, thông tin nhà cung cấp và hướng dẫn bảo quản. Ưu tiên sản phẩm có nhãn mác rõ ràng, bao bì nguyên vẹn và thông tin truy xuất nguồn gốc.</p>
+
+			<h3>4. Lựa chọn nơi bán uy tín</h3>
+			<p>Nên mua trứng tại siêu thị, cửa hàng thực phẩm hoặc nhà cung cấp có quy trình bảo quản phù hợp. Những địa điểm bán hàng uy tín thường cung cấp thông tin sản phẩm rõ ràng và giúp người tiêu dùng an tâm hơn khi lựa chọn.</p>
+
+			<h3>5. Kiểm tra trứng trước khi sử dụng</h3>
+			<p>Trước khi chế biến, hãy quan sát và kiểm tra từng quả trứng. Nếu trứng có mùi lạ, màu sắc bất thường hoặc dấu hiệu hư hỏng, không nên tiếp tục sử dụng. Đập trứng vào một chiếc bát riêng trước khi cho vào món ăn cũng là cách giúp kiểm tra chất lượng dễ dàng hơn.</p>
+
+			<h3>6. Bảo quản trứng đúng cách</h3>
+			<p>Sau khi mua về, nên bảo quản trứng theo hướng dẫn trên bao bì. Đối với trứng cần giữ lạnh, hãy đặt trong ngăn mát tủ lạnh và duy trì nhiệt độ ổn định. Không nên để trứng đã bảo quản lạnh ở nhiệt độ phòng quá lâu.</p>
+
+			<h3>Kết luận</h3>
+			<p>Việc lựa chọn trứng tươi không quá phức tạp nếu bạn chú ý đến tình trạng vỏ, thông tin sản phẩm và nguồn cung cấp. Kết hợp với cách bảo quản phù hợp, bạn có thể chủ động lựa chọn nguyên liệu chất lượng cho những bữa ăn gia đình. Ecco Mart luôn đồng hành cùng bạn trong hành trình mua sắm thực phẩm an toàn và tiện lợi!</p>
+		`
+	},
+
+	
+
+};
+
+const params = new URLSearchParams(window.location.search);
+const postId = params.get("id");
+const post = blogPosts[postId];
+
+if (post) {
+    document.querySelector(".blog__details__hero__text h2").textContent = post.title;
+
+    const meta = document.querySelectorAll(".blog__details__hero__text li");
+    meta[1].textContent = post.date;
+    meta[2].textContent = post.comments;
+
+    const article = document.querySelector(".blog__details__text");
+    article.querySelector("img").src = post.image;
+    article.querySelector("img").alt = post.title;
+
+    article.querySelectorAll("p, h3").forEach(el => el.remove());
+    article.insertAdjacentHTML("beforeend", post.content);
+
+    document.title = post.title + " | Ecco Mart";
+} else {
+    document.querySelector(".blog__details__hero__text h2").textContent =
+        "Bảo quản rau củ tươi lâu hơn trong tủ lạnh";
+}
+</script>
+
+</html>

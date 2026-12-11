@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="org" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#ffc35a"/><stop offset="0.55" stop-color="#f58a14"/><stop offset="1" stop-color="#b4500a"/></radialGradient>
+    <radialGradient id="app" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#ff7d6a"/><stop offset="0.6" stop-color="#d9261c"/><stop offset="1" stop-color="#8f1209"/></radialGradient>
+    <radialGradient id="str" cx="40%" cy="30%" r="75%"><stop offset="0" stop-color="#ff7b7b"/><stop offset="0.7" stop-color="#e01f2a"/><stop offset="1" stop-color="#920c14"/></radialGradient>
+    <radialGradient id="sh" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#000" stop-opacity="0.35"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+  </defs>
+  <ellipse cx="100" cy="178" rx="84" ry="12" fill="url(#sh)"/>
+  <circle cx="60" cy="122" r="46" fill="url(#org)"/>
+  <circle cx="60" cy="122" r="38" fill="#ffe2a6" opacity="0.9"/>
+  <g stroke="#f58a14" stroke-width="3" fill="none"><path d="M60 84 V160 M22 122 H98 M34 96 L86 148 M86 96 L34 148"/></g>
+  <circle cx="46" cy="104" r="10" fill="#fff" opacity="0.5"/>
+  <path d="M130 58 C112 62 110 92 118 110 C124 124 144 126 150 110 C158 90 152 60 130 58 Z" fill="url(#app)"/>
+  <path d="M136 56 C138 40 146 32 154 30 C152 44 146 54 136 56 Z" fill="#3fae3f"/>
+  <path d="M137 56 C137 46 138 40 140 34" stroke="#6b4423" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <ellipse cx="124" cy="78" rx="6" ry="10" fill="#fff" opacity="0.45"/>
+  <path d="M120 148 C112 152 110 166 116 172 C120 176 126 170 128 166 C134 170 142 166 142 154 C136 146 126 144 120 148 Z" fill="url(#str)"/>
+  <path d="M126 140 L124 130 M134 138 L136 128" stroke="#2e8b3a" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#ffd27a" opacity="0.9"><circle cx="126" cy="158" r="1.6"/><circle cx="134" cy="160" r="1.6"/><circle cx="130" cy="152" r="1.6"/></g>
+</svg>

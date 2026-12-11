@@ -1,0 +1,914 @@
+/* ==========================================================
+   eccomart theme: layout giữ nguyên từ Ogani,
+   màu sắc & kiểu dáng theo tone xanh lá + cam đất của eccomart
+   ========================================================== */
+
+:root {
+    --eco-green: #1f7a3d;
+    --eco-green-dark: #15592c;
+    --eco-ink: #1d3a26;
+    --eco-muted: #5d6b60;
+    --eco-mint: #f2f8ee;
+    --eco-peach: #f0a07c;
+    --eco-terra: #e07a5f;
+    --eco-cream: #fdf4ef;
+}
+
+body {
+    font-family: 'Nunito', 'Cairo', sans-serif;
+    color: var(--eco-ink);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Nunito', 'Cairo', sans-serif;
+    color: var(--eco-ink);
+}
+
+a {
+    color: var(--eco-ink);
+}
+
+a:hover {
+    color: var(--eco-green);
+    text-decoration: none;
+}
+
+/* ---------- Top bar & header ---------- */
+.eco-topbar {
+    background: var(--eco-green);
+    color: #fff;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 8px 16px;
+}
+
+.header {
+    background: #fff;
+    border-bottom: 1px solid #e6efe2;
+}
+
+.header__main {
+    align-items: center;
+    padding: 12px 0 4px;
+}
+
+.header__logo {
+    padding: 4px 0;
+}
+
+.header__logo img {
+    height: 56px;
+    width: auto;
+}
+
+.eco-search {
+    display: flex;
+    align-items: center;
+    background: #f6faf3;
+    border: 1px solid #dfe9da;
+    border-radius: 999px;
+    padding: 4px 4px 4px 18px;
+    margin: 0;
+}
+
+.eco-search input {
+    flex: 1;
+    border: 0;
+    background: transparent;
+    outline: none;
+    font-size: 15px;
+    min-width: 0;
+}
+
+.eco-search .site-btn {
+    background: var(--eco-green);
+    color: #fff;
+    border: 0;
+    border-radius: 999px;
+    padding: 10px 22px;
+    font-weight: 800;
+    text-transform: none;
+}
+
+.eco-header-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.eco-login {
+    font-weight: 800;
+    color: var(--eco-ink);
+}
+
+.eco-cart {
+    background: #fbe3d6;
+    color: #b4532a;
+    padding: 10px 16px;
+    border-radius: 999px;
+    font-weight: 800;
+}
+
+.eco-cart:hover {
+    color: #b4532a;
+}
+
+.eco-menu ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 6px 0 12px;
+    margin: 0;
+}
+
+.eco-menu li a {
+    display: inline-block;
+    padding: 8px 14px;
+    border-radius: 999px;
+    color: var(--eco-ink);
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.eco-menu li.active a,
+.eco-menu li a:hover {
+    background: #e8f3e3;
+    color: var(--eco-green);
+}
+
+.eco-menu__promo,
+.eco-menu__promo:hover {
+    background: var(--eco-terra) !important;
+    color: #fff !important;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+    background: var(--eco-mint);
+    padding: 24px 0 48px;
+}
+
+.hero__categories {
+    background: #fff;
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.hero__categories__all {
+    background: var(--eco-green);
+    border-radius: 18px 18px 0 0;
+}
+
+.hero__categories ul li a {
+    color: var(--eco-ink);
+}
+
+.eco-hero {
+    position: relative;
+    border-radius: 22px;
+    min-height: 380px;
+    overflow: hidden;
+    background-color: #dff0d5;
+}
+
+.eco-hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, #f2f8ee 12%, rgba(242, 248, 238, 0.75) 50%, rgba(242, 248, 238, 0.1) 100%);
+}
+
+.eco-hero .hero__text {
+    position: relative;
+    z-index: 1;
+    padding: 56px 48px;
+    max-width: 620px;
+}
+
+.eco-tag {
+    display: inline-block;
+    background: #fbe3d6;
+    color: #b4532a;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-weight: 800;
+    font-size: 13px;
+    margin-bottom: 16px;
+}
+
+.eco-hero h2 {
+    color: var(--eco-ink);
+    font-size: 50px;
+    font-weight: 900;
+    line-height: 1.12;
+    margin-bottom: 18px;
+}
+
+.eco-hero h2 em {
+    font-style: normal;
+    color: var(--eco-green);
+}
+
+.eco-hero p {
+    color: #4a5a4d;
+    font-size: 17px;
+    max-width: 480px;
+    margin-bottom: 28px;
+}
+
+.eco-hero .primary-btn,
+.primary-btn {
+    background: var(--eco-green);
+    color: #fff;
+    border-radius: 999px;
+    padding: 14px 30px;
+    font-weight: 800;
+    border: 0;
+}
+
+.primary-btn:hover {
+    background: var(--eco-green-dark);
+    color: #fff;
+}
+
+.eco-btn-outline {
+    display: inline-block;
+    border: 2px solid var(--eco-green);
+    color: var(--eco-green);
+    border-radius: 999px;
+    padding: 12px 26px;
+    font-weight: 800;
+    margin-left: 10px;
+}
+
+.eco-btn-outline:hover {
+    background: var(--eco-green);
+    color: #fff;
+}
+
+/* ---------- Section heads ---------- */
+.eco-section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.eco-section-head h2 {
+    font-size: 30px;
+    font-weight: 900;
+    margin: 0;
+    color: var(--eco-ink);
+}
+
+.eco-section-head a {
+    color: var(--eco-green);
+    font-weight: 800;
+}
+
+/* ---------- Categories ---------- */
+.eco-categories {
+    background: #fff;
+    padding: 56px 0 40px;
+}
+
+.eco-cat {
+    display: block;
+    height: 100%;
+    border-radius: 18px;
+    padding: 22px 14px;
+    text-align: center;
+    margin-bottom: 20px;
+    transition: transform 0.2s ease;
+}
+
+.eco-cat:hover {
+    transform: translateY(-3px);
+}
+
+.eco-cat--green {
+    background: #eef7e8;
+}
+
+.eco-cat--peach {
+    background: #fdf0ea;
+}
+
+.eco-cat__icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: #fff;
+    color: var(--eco-green);
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.eco-cat--peach .eco-cat__icon {
+    color: #d1663f;
+}
+
+.eco-cat h5 {
+    font-size: 16px;
+    font-weight: 800;
+    margin: 0 0 6px;
+}
+
+.eco-cat p {
+    font-size: 13px;
+    color: var(--eco-muted);
+    margin: 0;
+    line-height: 1.4;
+}
+
+.eco-badge {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    background: #fff;
+    border: 2px solid #e5ece1;
+    border-left-width: 6px;
+    border-radius: 16px;
+    padding: 18px 18px;
+    margin-bottom: 16px;
+    height: 100%;
+    box-shadow: 0 6px 16px rgba(30, 60, 40, .08);
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.eco-badge:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 24px rgba(30, 60, 40, .14);
+}
+
+.eco-badge h6 {
+    font-size: 16px;
+    font-weight: 900;
+    margin: 0 0 2px;
+    color: var(--eco-ink);
+}
+
+.eco-badge p {
+    font-size: 13px;
+    color: var(--eco-ink);
+    opacity: .8;
+    margin: 0;
+}
+
+.eco-dot {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    box-shadow: 0 0 0 4px rgba(255, 255, 255, .7);
+}
+
+/* Mỗi chứng nhận một màu nền riêng, theo màu chấm */
+.eco-badge:has(.eco-dot--green) {
+    background: linear-gradient(135deg, #f1fbea 0%, #d9f2c8 100%);
+    border-color: #bfe3a6;
+    border-left-color: #4caf3a;
+}
+
+.eco-badge:has(.eco-dot--darkgreen) {
+    background: linear-gradient(135deg, #e9f6ee 0%, #c9ead5 100%);
+    border-color: #b5dcc2;
+    border-left-color: #1f7a45;
+}
+
+.eco-badge:has(.eco-dot--peach) {
+    background: linear-gradient(135deg, #fff4ec 0%, #ffd9c4 100%);
+    border-color: #f5c3a6;
+    border-left-color: #e07a5f;
+}
+
+.eco-badge:has(.eco-dot--brown) {
+    background: linear-gradient(135deg, #fbf3e8 0%, #efd9bf 100%);
+    border-color: #e6c6a3;
+    border-left-color: #c8794a;
+}
+
+.eco-badge:has(.eco-dot--green) .eco-dot { background: #4caf3a; }
+.eco-badge:has(.eco-dot--darkgreen) .eco-dot { background: #1f7a45; }
+.eco-badge:has(.eco-dot--peach) .eco-dot { background: #e07a5f; }
+.eco-badge:has(.eco-dot--brown) .eco-dot { background: #c8794a; }
+
+.eco-dot--green { background: #4caf3a; }
+.eco-dot--darkgreen { background: var(--eco-green); }
+.eco-dot--peach { background: var(--eco-peach); }
+.eco-dot--brown { background: #c8794a; }
+
+/* ---------- Seasonal products ---------- */
+.eco-seasonal {
+    background: var(--eco-cream);
+    padding: 56px 0;
+}
+
+.eco-product {
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    border-radius: 18px;
+    padding: 14px;
+    margin-bottom: 24px;
+    height: calc(100% - 24px);
+}
+
+.eco-product__pic {
+    height: 190px;
+    border-radius: 14px;
+    overflow: hidden;
+    margin-bottom: 12px;
+}
+
+.eco-product__pic img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.eco-chip {
+    display: inline-block;
+    align-self: flex-start;
+    font-size: 12px;
+    font-weight: 800;
+    padding: 4px 10px;
+    border-radius: 999px;
+    margin-bottom: 8px;
+}
+
+.eco-chip--green { background: #e4f2d8; color: #2d6b1e; }
+.eco-chip--peach { background: #fbe3d6; color: #b4532a; }
+.eco-chip--brown { background: #f3e6d9; color: #8a5a2b; }
+
+.eco-product h6 {
+    margin: 0;
+}
+
+.eco-product h6 a {
+    font-size: 17px;
+    font-weight: 800;
+    color: var(--eco-ink);
+}
+
+.eco-product__unit {
+    color: #6b7a6e;
+    font-size: 14px;
+    margin: 2px 0 12px;
+}
+
+.eco-product__bottom {
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.eco-price {
+    color: var(--eco-green);
+    font-weight: 900;
+    font-size: 18px;
+}
+
+.eco-add {
+    background: var(--eco-green);
+    color: #fff;
+    padding: 8px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.eco-add:hover {
+    background: var(--eco-green-dark);
+    color: #fff;
+}
+
+/* ---------- Green banner ---------- */
+.eco-cta-wrap {
+    background: #fff;
+    padding: 40px 0;
+}
+
+.eco-cta {
+    background: var(--eco-green);
+    border-radius: 24px;
+    padding: 44px 48px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.eco-cta h3 {
+    color: #fff;
+    font-weight: 900;
+    font-size: 34px;
+    margin: 0 0 8px;
+}
+
+.eco-cta p {
+    color: #e3f2d9;
+    margin: 0;
+    max-width: 640px;
+    font-size: 16px;
+}
+
+.eco-cta__btn {
+    background: var(--eco-peach);
+    color: var(--eco-ink);
+    font-weight: 800;
+    padding: 14px 28px;
+    border-radius: 999px;
+}
+
+.eco-cta__btn:hover {
+    background: #e8906a;
+    color: var(--eco-ink);
+}
+
+/* ---------- Latest products & blog ---------- */
+.latest-product {
+    background: #fff;
+}
+
+.latest-product__text h4 {
+    font-weight: 900;
+    color: var(--eco-ink);
+}
+
+.from-blog {
+    background: var(--eco-mint);
+}
+
+.from-blog .blog__item {
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    margin-bottom: 24px;
+}
+
+.blog__item h5 a {
+    color: var(--eco-ink);
+    font-weight: 800;
+}
+
+/* ---------- Footer ---------- */
+.eco-footer {
+    background: #163a22;
+    color: #cfe3c8;
+    padding-top: 56px;
+}
+
+.eco-footer h6 {
+    color: #fff;
+    font-weight: 800;
+}
+
+.eco-footer a,
+.eco-footer li {
+    color: #cfe3c8;
+}
+
+.eco-footer a:hover {
+    color: #fff;
+}
+
+.eco-footer__tagline {
+    color: #cfe3c8;
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+.eco-footer .footer__about__logo a {
+    display: inline-block;
+    background: #fff;
+    border-radius: 14px;
+    padding: 8px 12px;
+}
+
+.eco-footer .footer__about__logo img {
+    height: 52px;
+}
+
+.eco-footer .footer__widget__social a {
+    background: rgba(255, 255, 255, 0.12);
+    color: #fff;
+}
+
+.eco-footer .footer__copyright {
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    margin-top: 32px;
+    padding: 20px 0;
+}
+
+.eco-footer .footer__copyright__text,
+.eco-footer .footer__copyright__text p,
+.eco-footer .footer__copyright__text a {
+    color: #cfe3c8;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 991px) {
+    .eco-hero {
+        min-height: 300px;
+    }
+    .eco-hero .hero__text {
+        padding: 36px 28px;
+    }
+    .eco-hero h2 {
+        font-size: 36px;
+    }
+}
+
+@media (max-width: 767px) {
+    .header__logo img {
+        height: 46px;
+    }
+    .eco-hero h2 {
+        font-size: 30px;
+    }
+    .eco-hero .hero__text {
+        padding: 28px 20px;
+    }
+    .eco-btn-outline {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+    .eco-section-head h2 {
+        font-size: 24px;
+    }
+    .eco-cta {
+        padding: 28px 22px;
+    }
+    .eco-cta h3 {
+        font-size: 26px;
+    }
+    .eco-product__pic {
+        height: 140px;
+    }
+}
+
+/* header actions must not sit under the mobile hamburger */
+@media (max-width: 991px) {
+    .eco-header-actions {
+        padding-right: 52px;
+    }
+    .header .humberger__open {
+        top: 22px;
+        right: 16px;
+    }
+}
+
+/* 5 danh mục mỗi hàng trên desktop, giống bố cục tham khảo */
+@media (min-width: 992px) {
+    .eco-cat-grid > div {
+        flex: 0 0 20%;
+        max-width: 20%;
+    }
+}
+
+/* ---------- Danh mục: minh họa + nền lá/mầm ---------- */
+.eco-cat__art {
+    position: relative;
+    display: block;
+    width: 130px;
+    height: 120px;
+    margin: 0 auto 12px;
+}
+
+.eco-cat__art::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url('../img/cat-icons/leaf-green.svg') center / contain no-repeat;
+}
+
+.eco-cat--peach .eco-cat__art::before {
+    background-image: url('../img/cat-icons/leaf-peach.svg');
+}
+
+.eco-cat__art img {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* ---------- Danh mục: ảnh sản phẩm thật, tròn, nổi bật ---------- */
+.eco-cat__art {
+    width: 124px;
+    height: 124px;
+    margin: 0 auto 14px;
+}
+
+.eco-cat__art::before {
+    display: none;
+}
+
+.eco-cat__art img {
+    width: 124px;
+    height: 124px;
+    border-radius: 50%;
+    border: 4px solid #fff;
+    box-shadow: 0 8px 18px rgba(31, 122, 61, 0.18);
+    object-fit: cover;
+}
+
+.eco-cat:hover .eco-cat__art img {
+    box-shadow: 0 12px 24px rgba(31, 122, 61, 0.28);
+}
+
+/* ---------- Danh mục: minh họa SVG đậm màu, bóng đổ ---------- */
+.eco-cat__art {
+    width: 140px;
+    height: 140px;
+    margin: 0 auto 12px;
+}
+
+.eco-cat__art::before {
+    display: none;
+}
+
+.eco-cat__art img {
+    width: 140px;
+    height: 140px;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    filter: drop-shadow(0 8px 10px rgba(31, 58, 38, 0.18));
+    object-fit: contain;
+}
+
+.eco-cat:hover .eco-cat__art img {
+    transform: scale(1.04);
+    transition: transform 0.2s ease;
+}
+
+/* ---------- Danh mục: ảnh thật Pexels, tròn ---------- */
+.eco-cat__art {
+    width: 124px;
+    height: 124px;
+    margin: 0 auto 14px;
+}
+
+.eco-cat__art::before {
+    display: none;
+}
+
+.eco-cat__art img {
+    width: 124px;
+    height: 124px;
+    border: 4px solid #fff;
+    border-radius: 50%;
+    box-shadow: 0 8px 18px rgba(31, 122, 61, 0.18);
+    filter: none;
+    object-fit: cover;
+}
+
+.eco-cat:hover .eco-cat__art img {
+    transform: none;
+    box-shadow: 0 12px 24px rgba(31, 122, 61, 0.28);
+}
+
+/* ---------- Danh mục: bản minh họa SVG ban đầu, nền lá/mầm ---------- */
+.eco-cat__art {
+    position: relative;
+    display: block;
+    width: 130px;
+    height: 120px;
+    margin: 0 auto 12px;
+}
+
+.eco-cat__art::before {
+    content: '';
+    display: block;
+    position: absolute;
+    inset: 0;
+    background: url('../img/cat-icons/leaf-green.svg') center / contain no-repeat;
+}
+
+.eco-cat--peach .eco-cat__art::before {
+    background-image: url('../img/cat-icons/leaf-peach.svg');
+}
+
+.eco-cat__art img {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    filter: none;
+    object-fit: contain;
+}
+
+.eco-cat:hover .eco-cat__art img {
+    transform: none;
+}
+
+/* ---------- Giỏ hàng, thông báo, trạng thái sản phẩm (shop.js) ---------- */
+.eco-toast {
+    position: fixed;
+    left: 50%;
+    bottom: 24px;
+    transform: translate(-50%, 20px);
+    background: var(--eco-ink);
+    color: #fff;
+    padding: 12px 22px;
+    border-radius: 999px;
+    font-weight: 700;
+    box-shadow: 0 10px 30px rgba(31, 58, 38, 0.25);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity .25s ease, transform .25s ease;
+    z-index: 9999;
+    max-width: calc(100% - 32px);
+    text-align: center;
+}
+.eco-toast.is-visible { opacity: 1; transform: translate(-50%, 0); }
+
+.eco-empty { color: var(--eco-muted); font-weight: 700; padding: 24px 0; }
+.eco-note { color: var(--eco-muted); font-size: 14px; margin-top: 10px; }
+.eco-error { color: #c0392b; font-weight: 700; min-height: 20px; margin: 10px 0; }
+.is-disabled { opacity: .55; pointer-events: none; }
+.checkout__input input.is-invalid { border-color: #c0392b !important; }
+
+.eco-qty {
+    width: 34px; height: 34px; border: 2px solid #d3e4c8; background: #fff;
+    border-radius: 50%; color: var(--eco-ink); font-weight: 800; line-height: 1;
+}
+.eco-qty:hover { background: var(--eco-green); border-color: var(--eco-green); color: #fff; }
+.eco-qty__val { display: inline-block; min-width: 40px; text-align: center; font-weight: 800; }
+.eco-remove { border: 0; background: none; font-size: 22px; color: var(--eco-muted); }
+.eco-remove:hover { color: #c0392b; }
+
+.eco-pay-title { font-weight: 800; color: var(--eco-ink); margin: 18px 0 8px; }
+.eco-success {
+    background: #fff; border-radius: 20px; padding: 40px 28px; text-align: center;
+    box-shadow: 0 6px 20px rgba(31, 58, 38, 0.08); max-width: 640px; margin: 0 auto;
+}
+.eco-success h4 { color: var(--eco-green); font-weight: 900; font-size: 26px; margin-bottom: 14px; }
+.eco-success .primary-btn { margin: 8px 6px 0; }
+.eco-detail__ph { width: 100%; height: 420px; }
+
+/* Giá khuyến mãi: giá mới, giá gốc gạch ngang, dòng tiết kiệm, nhãn % góc trái ảnh */
+.eco-price--old {
+    color: var(--eco-muted);
+    font-size: 0.85em;
+    font-weight: 600;
+    text-decoration: line-through;
+    margin-left: 4px;
+}
+
+.eco-price-box {
+    display: flex;
+    flex-direction: column;
+}
+
+.eco-price-sub {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.eco-save {
+    color: #e5484d;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.eco-product__pic {
+    position: relative;
+}
+
+.eco-discount {
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: #f5c518;
+    color: var(--eco-ink);
+    font-size: 15px;
+    font-weight: 900;
+    padding: 6px 12px;
+    border-radius: 14px 0 14px 0;
+    z-index: 2;
+}
+
+/* Ảnh nhỏ chọn xem trên trang chi tiết */
+.eco-thumbs { display: flex; gap: 10px; margin-top: 12px; flex-wrap: wrap; }
+.eco-thumb { border: 2px solid #eee; border-radius: 10px; padding: 0; width: 72px; height: 72px; overflow: hidden; background: #fff; cursor: pointer; }
+.eco-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.eco-thumb.is-active { border-color: var(--eco-green); }

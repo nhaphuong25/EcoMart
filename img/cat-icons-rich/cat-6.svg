@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#dfe9ef"/><stop offset="0.4" stop-color="#ffffff"/><stop offset="1" stop-color="#c9d6de"/></linearGradient>
+    <linearGradient id="milk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f1efe8"/></linearGradient>
+    <linearGradient id="oj" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffb13b"/><stop offset="0.5" stop-color="#ff8c12"/><stop offset="1" stop-color="#d96a06"/></linearGradient>
+    <radialGradient id="sh" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#000" stop-opacity="0.35"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+  </defs>
+  <ellipse cx="100" cy="180" rx="84" ry="11" fill="url(#sh)"/>
+  <path d="M28 70 L80 70 L82 170 Q82 178 74 178 L36 178 Q28 178 28 170 Z" fill="url(#glass)" stroke="#b7c7d1" stroke-width="2"/>
+  <path d="M30 100 L80 100 L81 170 Q81 176 74 176 L36 176 Q30 176 30 170 Z" fill="url(#milk)"/>
+  <path d="M34 86 L40 150" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+  <path d="M26 62 L84 62 L84 70 L26 70 Z" fill="#fff" stroke="#b7c7d1" stroke-width="1.5"/>
+  <path d="M104 116 L150 116 L150 170 Q150 178 142 178 L112 178 Q104 178 104 170 Z" fill="url(#oj)"/>
+  <path d="M104 116 L150 116 L127 92 Z" fill="#fff" opacity="0.0"/>
+  <path d="M112 90 L142 90 L150 116 L104 116 Z" fill="#fff"/>
+  <rect x="112" y="78" width="30" height="14" rx="4" fill="#1f7a3d"/>
+  <rect x="110" y="122" width="10" height="46" rx="5" fill="#fff" opacity="0.55"/>
+  <ellipse cx="127" cy="150" rx="18" ry="16" fill="#fff" opacity="0.15"/>
+  <path d="M122 150 L132 150 M127 145 L127 155" stroke="#fff" stroke-width="0" fill="none"/>
+  <circle cx="170" cy="168" r="10" fill="#ffb13b" opacity="0.9"/>
+  <circle cx="170" cy="168" r="10" fill="none" stroke="#d96a06" stroke-width="1.5"/>
+  <path d="M170 158 L170 178 M160 168 L180 168" stroke="#d96a06" stroke-width="1.2"/>
+</svg>
