@@ -1788,9 +1788,9 @@ window.ECCO_PRODUCTS = [
         "id": "ngu-coc-va-hat-01",
         "name": "Gạo thơm ST25",
         "cat": "ngu-coc",
-        "image": "img/products/Gạo-thơm-ST-25.jpg",
+        "image": "img/products/Gao-thom-ST-25.jpg",
         "images": [
-            "img/products/Gạo-thơm-ST-25.jpg"
+            "img/products/Gao-thom-ST-25.jpg"
         ],
         "tags": [],
         "featured": false,
