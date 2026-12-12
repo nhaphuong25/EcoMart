@@ -1834,5 +1834,106 @@ window.ECCO_PRODUCTS = [
 		"shortDesc": "Đậu phộng nhân được làm sạch, hạt chắc, có vị béo bùi tự nhiên. Thích hợp dùng để rang, chế biến món ăn, làm sữa đậu phộng hoặc làm nguyên liệu cho các món bánh.",
 		"description": "Đậu phộng chứa protein thực vật, chất béo không bão hòa, chất xơ, vitamin E và một số khoáng chất.",
 		"usage": "Có thể rang chín, luộc, chế biến món ăn hoặc xay làm sữa đậu phộng. Nên kiểm tra và loại bỏ hạt có dấu hiệu ẩm mốc trước khi sử dụng."
+	},
+	{
+		"id": "ngu-coc-va-hat-03",
+		"name": "Đậu xanh",
+		"cat": "ngu-coc",
+		"image": "img/products/dau-xanh.jpg",
+		"images": [
+			"img/products/dau-xanh.jpg"
+		],
+		"tags": [],
+		"featured": false,
+		"discount": 0,
+		"units": [
+			{
+				"id": "u1",
+				"label": "1kg",
+				"price": 45000
+			}
+		],
+		"origin": "Việt Nam",
+		"expiry": "Theo bao bì",
+		"storage": "Bảo quản nơi khô ráo, thoáng mát, tránh ánh nắng trực tiếp. Đậy kín bao bì sau khi sử dụng để hạn chế ẩm mốc và côn trùng.",
+		"shortDesc": "Đậu xanh có hạt chắc, màu xanh tự nhiên, vị bùi thơm. Thích hợp dùng để nấu chè, nấu cháo, làm xôi, chế biến sữa đậu xanh và các món bánh.",
+		"description": "Đậu xanh cung cấp protein thực vật, chất xơ, carbohydrate, vitamin và một số khoáng chất, góp phần đa dạng hóa khẩu phần ăn hằng ngày.",
+		"usage": "Có thể ngâm và nấu chè, nấu cháo, làm xôi, chế biến sữa đậu xanh hoặc sử dụng làm nguyên liệu cho các món bánh. Nên kiểm tra và loại bỏ hạt có dấu hiệu ẩm mốc trước khi sử dụng."
+	},
+	{
+		"id": "ngu-coc-va-hat-04",
+		"name": "Hạnh nhân nguyên hạt",
+		"cat": "ngu-coc",
+		"image": "img/products/hanh-nhan-nguyen-hat.jpg",
+		"images": [
+			"img/products/hanh-nhan-nguyen-hat.jpg"
+		],
+		"tags": [],
+		"featured": false,
+		"discount": 0,
+		"units": [
+			{
+				"id": "u1",
+				"label": "1kg",
+				"price": 250000
+			}
+		],
+		"origin": "Theo thông tin trên bao bì",
+		"expiry": "Theo bao bì",
+		"storage": "Bảo quản trong hộp kín hoặc túi có khóa kéo, đặt ở nơi khô ráo, thoáng mát, tránh ánh nắng trực tiếp và độ ẩm cao. Đậy kín sau mỗi lần sử dụng để giữ chất lượng hạt.",
+		"shortDesc": "Hạnh nhân nguyên hạt có vị béo bùi tự nhiên, kết cấu giòn và hương thơm đặc trưng. Phù hợp dùng làm món ăn nhẹ, kết hợp với ngũ cốc, sữa chua hoặc chế biến các món bánh.",
+		"description": "Hạnh nhân cung cấp protein thực vật, chất béo không bão hòa, chất xơ, vitamin E và một số khoáng chất như magie.",
+		"usage": "Có thể sử dụng trực tiếp, rang nhẹ, kết hợp với sữa chua, ngũ cốc, salad hoặc dùng làm nguyên liệu chế biến bánh và sữa hạnh nhân. Kiểm tra chất lượng hạt trước khi sử dụng."
+	},
+	{
+		"id": "ngu-coc-va-hat-05",
+		"name": "Hạt bí xanh tách vỏ",
+		"cat": "ngu-coc",
+		"image": "img/products/hat-bi-xanh-tach-vo.jpg",
+		"images": [
+			"img/products/hat-bi-xanh-tach-vo.jpg"
+		],
+		"tags": [],
+		"featured": false,
+		"discount": 0,
+		"units": [
+			{
+				"id": "u1",
+				"label": "1kg",
+				"price": 180000
+			}
+		],
+		"origin": "Theo thông tin trên bao bì",
+		"expiry": "Theo bao bì",
+		"storage": "Bảo quản trong hộp kín hoặc túi có khóa kéo, đặt ở nơi khô ráo, thoáng mát, tránh ánh nắng trực tiếp và độ ẩm cao. Đậy kín bao bì sau mỗi lần sử dụng để hạn chế hạt bị ẩm.",
+		"shortDesc": "Hạt bí xanh tách vỏ có màu xanh tự nhiên, vị bùi béo và kết cấu giòn nhẹ. Sản phẩm phù hợp dùng làm món ăn nhẹ, kết hợp với ngũ cốc, salad hoặc chế biến các món bánh.",
+		"description": "Hạt bí xanh cung cấp protein thực vật, chất béo không bão hòa, chất xơ và một số khoáng chất như magie, kẽm và sắt.",
+		"usage": "Có thể sử dụng trực tiếp nếu sản phẩm đã được chế biến phù hợp, rang nhẹ hoặc kết hợp với salad, sữa chua, ngũ cốc và các món bánh. Kiểm tra thông tin hướng dẫn sử dụng trên bao bì trước khi dùng."
+	},
+	{
+	    "id": "ngu-coc-va-hat-06",
+	    "name": "Hạt chia Peru",
+	    "cat": "ngu-coc",
+	    "image": "img/products/hat-chia-peru.jpg",
+	    "images": [
+	        "img/products/hat-chia-peru.jpg"
+	    ],
+	    "tags": [],
+	    "featured": false,
+	    "discount": 0,
+	    "units": [
+	        {
+	            "id": "u1",
+	            "label": "1kg",
+	            "price": 220000
+	        }
+	    ],
+	    "origin": "Peru",
+	    "expiry": "Theo bao bì",
+	    "storage": "Bảo quản trong hộp kín hoặc túi có khóa kéo, đặt ở nơi khô ráo, thoáng mát, tránh ánh nắng trực tiếp và độ ẩm. Đậy kín bao bì sau mỗi lần sử dụng.",
+	    "shortDesc": "Hạt chia Peru có kích thước nhỏ, màu sắc tự nhiên, giàu chất xơ và có khả năng hấp thụ nước tạo thành lớp gel đặc trưng. Phù hợp để kết hợp với sữa chua, sinh tố, nước uống và các món ăn hằng ngày.",
+	    "description": "Hạt chia cung cấp chất xơ, protein thực vật, axit béo omega-3 và một số khoáng chất như canxi, magie và phốt pho.",
+	    "usage": "Có thể ngâm hạt chia với nước khoảng 15–20 phút trước khi sử dụng, sau đó kết hợp với nước ép, sinh tố, sữa chua hoặc yến mạch. Không nên ăn hạt khô với lượng lớn; cần sử dụng cùng đủ chất lỏng."
 	}
+
 ];
