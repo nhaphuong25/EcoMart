@@ -1808,5 +1808,31 @@ window.ECCO_PRODUCTS = [
         "shortDesc": "Hạt gạo dài, trắng trong, khi nấu cho cơm dẻo mềm, thơm nhẹ và có vị ngọt tự nhiên. Phù hợp cho bữa cơm gia đình hằng ngày.",
         "description": "Gạo 100%, chứa carbohydrate, protein, một lượng nhỏ chất xơ và vitamin nhóm B.",
         "usage": "Vo gạo nhẹ tay 1–2 lần, nấu với tỷ lệ gạo và nước khoảng 1:1,2. Có thể dùng nấu cơm, cháo hoặc cơm chiên."
-    }
+    },
+   
+   {
+		"id": "ngu-coc-va-hat-02",
+		"name": "Đậu phộng (lạc) nhân",
+		"cat": "ngu-coc",
+		"image": "img/products/dau-phong-nhan.jpg",
+		"images": [
+			"img/products/dau-phong-nhan.jpg"
+		],
+		"tags": [],
+		"featured": false,
+		"discount": 0,
+		"units": [
+			{
+				"id": "u1",
+				"label": "1kg",
+				"price": 45000
+			}
+		],
+		"origin": "Việt Nam",
+		"expiry": "Theo bao bì",
+		"storage": "Bảo quản nơi khô ráo, thoáng mát, tránh ánh nắng trực tiếp. Đậy kín bao bì sau khi sử dụng để hạn chế ẩm mốc và côn trùng.",
+		"shortDesc": "Đậu phộng nhân được làm sạch, hạt chắc, có vị béo bùi tự nhiên. Thích hợp dùng để rang, chế biến món ăn, làm sữa đậu phộng hoặc làm nguyên liệu cho các món bánh.",
+		"description": "Đậu phộng chứa protein thực vật, chất béo không bão hòa, chất xơ, vitamin E và một số khoáng chất.",
+		"usage": "Có thể rang chín, luộc, chế biến món ăn hoặc xay làm sữa đậu phộng. Nên kiểm tra và loại bỏ hạt có dấu hiệu ẩm mốc trước khi sử dụng."
+	}
 ];
