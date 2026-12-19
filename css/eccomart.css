@@ -971,3 +971,7 @@
     border-radius: 50px;
 	border: 0px solid green;
 }
+/* canh đều 2 bên*/
+.blog__item__text p, .blog__details__text p, .blogPosts-content {
+	text-align: justify;
+}
