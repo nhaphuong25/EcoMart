@@ -1,0 +1,327 @@
+/* Các trang phụ (shop-grid, blog, checkout, contact, giỏ hàng) theo tone eccomart */
+
+/* Thanh tiêu đề: nền xanh mint thay ảnh cam của Ogani */
+.breadcrumb-section.set-bg,
+.breadcrumb-section {
+    background: var(--eco-mint) !important;
+    background-image: none !important;
+    padding: 36px 0;
+}
+
+.breadcrumb-section .breadcrumb__text h2 {
+    color: var(--eco-ink);
+    font-size: 34px;
+    font-weight: 900;
+    margin-bottom: 8px;
+}
+
+.breadcrumb-section .breadcrumb__option a,
+.breadcrumb-section .breadcrumb__option span {
+    color: var(--eco-muted);
+    font-weight: 700;
+}
+
+.breadcrumb-section .breadcrumb__option a:hover {
+    color: var(--eco-green);
+}
+
+/* Sidebar */
+.sidebar__item h4 {
+    color: var(--eco-ink);
+    font-weight: 900;
+    font-size: 18px;
+}
+
+.sidebar__item ul li a {
+    color: #3a4a3e;
+    font-weight: 700;
+}
+
+.sidebar__item ul li a:hover {
+    color: var(--eco-green);
+}
+
+/* Thẻ sản phẩm */
+.product__item {
+    background: #fff;
+    border: 1px solid #e5ece1;
+    border-radius: 18px;
+    overflow: hidden;
+    margin-bottom: 30px;
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.product__item:hover {
+    box-shadow: 0 12px 28px rgba(31, 58, 38, 0.1);
+    transform: translateY(-3px);
+}
+
+.product__item__pic {
+    border-radius: 0;
+}
+
+.product__item__text {
+    padding: 16px 18px 20px;
+}
+
+.product__item__text h6 a {
+    color: var(--eco-ink);
+    font-weight: 800;
+}
+
+.product__item__text h5 {
+    color: var(--eco-green);
+    font-weight: 900;
+}
+
+.product__item__pic__hover a {
+    background: #fff;
+    color: var(--eco-green);
+}
+
+.product__item__pic__hover a:hover {
+    background: var(--eco-green);
+    color: #fff;
+}
+
+/* Phân trang */
+.product__pagination a {
+    border-radius: 999px;
+    color: var(--eco-ink);
+    font-weight: 800;
+}
+
+.product__pagination a.active,
+.product__pagination a:hover {
+    background: var(--eco-green);
+    color: #fff;
+    border-color: var(--eco-green);
+}
+
+/* Blog */
+.blog__item {
+    background: #fff;
+    border: 1px solid #e5ece1;
+    border-radius: 18px;
+    overflow: hidden;
+    margin-bottom: 30px;
+}
+
+.blog__item__text {
+    padding: 20px 22px 24px;
+}
+
+.blog__item__text h5 a,
+.blog__item__text h5 {
+    color: var(--eco-ink);
+    font-weight: 900;
+}
+
+.blog__item__text h5 a:hover {
+    color: var(--eco-green);
+}
+
+.blog__btn {
+    color: var(--eco-green);
+    font-weight: 800;
+}
+
+/* Giỏ hàng */
+.shoping__cart__table thead {
+    background: var(--eco-mint);
+}
+
+.shoping__cart__table thead th {
+    color: var(--eco-ink);
+    font-weight: 900;
+}
+
+.shoping__cart__price,
+.shoping__cart__total {
+    color: var(--eco-green);
+    font-weight: 800;
+}
+
+/* Thanh toán */
+.checkout__form h4,
+.checkout__order h4 {
+    color: var(--eco-ink);
+    font-weight: 900;
+}
+
+.checkout__order {
+    background: var(--eco-mint);
+    border-radius: 18px;
+    padding: 28px;
+}
+
+.checkout__input input,
+.checkout__input textarea {
+    border: 2px solid #e5ece1;
+    border-radius: 12px;
+}
+
+.checkout__input input:focus,
+.checkout__input textarea:focus {
+    border-color: var(--eco-green);
+    outline: none;
+}
+
+/* Liên hệ */
+.contact__form input,
+.contact__form textarea {
+    border: 2px solid #e5ece1;
+    border-radius: 12px;
+}
+
+.contact__form input:focus,
+.contact__form textarea:focus {
+    border-color: var(--eco-green);
+    outline: none;
+}
+
+.contact__content h4,
+.contact__text h4 {
+    color: var(--eco-ink);
+    font-weight: 900;
+}
+
+/* Trang cửa hàng: theo bố cục trang chủ eccomart */
+.eco-shop .sidebar__item h4 {
+    font-weight: 900;
+    color: var(--eco-ink);
+    font-size: 18px;
+}
+
+.eco-shop .sidebar__item ul li a {
+    color: #3a4a3e;
+    font-weight: 700;
+}
+
+.eco-shop .sidebar__item ul li a:hover {
+    color: var(--eco-green);
+}
+
+.eco-check {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+    color: #3a4a3e;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.eco-check input {
+    accent-color: var(--eco-green);
+}
+
+.eco-shop__bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 26px;
+}
+
+.eco-shop__bar .eco-section-head {
+    margin-bottom: 0;
+}
+
+.eco-shop__count {
+    display: block;
+    color: var(--eco-muted);
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.eco-shop__sort {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    color: var(--eco-ink);
+}
+
+.eco-shop__sort select {
+    border: 2px solid #d3e4c8;
+    border-radius: 999px;
+    padding: 8px 16px;
+    background: #fff;
+    color: var(--eco-ink);
+    font-weight: 700;
+}
+
+.eco-shop .eco-product {
+    margin-bottom: 24px;
+}
+
+/* Giỏ hàng: ô ảnh tạm, chờ ảnh sản phẩm thật */
+.eco-cart__ph {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 90px;
+    height: 90px;
+    background: var(--eco-mint);
+    border: 2px dashed #b9d4ad;
+    border-radius: 12px;
+    color: var(--eco-muted);
+    font-weight: 700;
+    font-size: 13px;
+    vertical-align: middle;
+    margin-right: 16px;
+}
+
+.shoping__cart__item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.shoping__cart__item .eco-cart__ph {
+    margin-right: 0;
+    flex-shrink: 0;
+}
+
+.shoping__cart__table table tbody tr td.shoping__cart__item img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-right: 0;
+    flex-shrink: 0;
+}
+
+.shoping__cart__item h5 {
+    margin: 0;
+}
+
+.eco-shop .sidebar__item ul li a.is-active { color: var(--eco-green); font-weight: 900; }
+
+
+/* Hiệu ứng gạch chân danh mục sản phẩm */
+#eco-cats li a {
+    display: inline-block !important;
+    position: relative;
+    text-decoration: none !important;
+}
+
+#eco-cats li a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 100%;
+    height: 2px;
+    background-color: #1f7a3d;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+}
+
+#eco-cats li a:hover::after {
+    transform: scaleX(1);
+}
+

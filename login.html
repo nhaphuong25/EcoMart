@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng nhập | Ecco Mart</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/font-awesome.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/eccomart.css">
+  <style>
+    body{font-family:'Nunito',sans-serif;background:#f7f8f2;color:#333}
+    .auth-wrap{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:35px 15px}
+    .auth-card{width:100%;max-width:470px;background:#fff;border-radius:18px;padding:38px;box-shadow:0 10px 35px rgba(38,70,45,.09)}
+    .auth-logo{text-align:center;margin-bottom:18px}.auth-logo img{max-width:175px;height:auto}
+    .auth-card h2{text-align:center;font-weight:900;color:#254b35;margin:8px 0}
+    .auth-sub{text-align:center;color:#777;margin-bottom:26px}
+    .auth-field{margin-bottom:17px}.auth-field label{font-weight:800;margin-bottom:7px}
+    .auth-field input{width:100%;height:48px;border:1px solid #ddd;border-radius:8px;padding:0 14px;outline:none}
+    .auth-field input:focus{border-color:#7aab70;box-shadow:0 0 0 3px rgba(122,171,112,.13)}
+    .auth-btn{width:100%;border:0;border-radius:8px;background:#7aab70;color:#fff;font-weight:900;padding:13px;margin-top:5px}
+    .auth-btn:hover{background:#5f9256;color:#fff}
+    .auth-bottom{text-align:center;margin:20px 0 0;color:#666}.auth-bottom a,.back-home{color:#56864e;font-weight:800}
+    .auth-message{display:none;margin-top:14px;padding:10px;border-radius:7px;font-size:14px}
+    @media(max-width:480px){.auth-card{padding:27px 20px}}
+  </style>
+</head>
+<body>
+  <main class="auth-wrap">
+    <section class="auth-card">
+      <div class="auth-logo"><a href="index.html"><img src="img/logo-eccomart.png" alt="Ecco Mart"></a></div>
+      <h2>Chào mừng trở lại!</h2>
+      <p class="auth-sub">Đăng nhập để tiếp tục mua sắm tại Ecco Mart</p>
+      <form id="loginForm">
+        <div class="auth-field">
+          <label for="loginEmail">Email</label>
+          <input id="loginEmail" type="email" placeholder="Nhập email của bạn" autocomplete="email" required>
+        </div>
+        <div class="auth-field">
+          <label for="loginPassword">Mật khẩu</label>
+          <input id="loginPassword" type="password" placeholder="Nhập mật khẩu" autocomplete="current-password" required>
+        </div>
+        <button class="auth-btn" type="submit">ĐĂNG NHẬP</button>
+        <div id="loginMessage" class="auth-message" role="alert"></div>
+      </form>
+      <p class="auth-bottom">Chưa có tài khoản? <a href="signup.html">Đăng ký ngay</a></p>
+      <p class="auth-bottom"><a class="back-home" href="index.html">← Quay về trang chủ</a></p>
+    </section>
+  </main>
+  <script>
+    // Bản demo giao diện: tài khoản được lưu trên trình duyệt hiện tại.
+    // Không dùng cách lưu mật khẩu này cho website thật.
+    document.getElementById('loginForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const email = document.getElementById('loginEmail').value.trim().toLowerCase();
+      const password = document.getElementById('loginPassword').value;
+      const message = document.getElementById('loginMessage');
+      const users = JSON.parse(localStorage.getItem('eccoUsers') || '[]');
+      const user = users.find(item => item.email === email && item.password === password);
+      message.style.display = 'block';
+      if(user){
+        localStorage.setItem('eccoCurrentUser', JSON.stringify({name:user.name,email:user.email}));
+        message.style.background = '#eaf5e7';
+        message.style.color = '#285b2d';
+        message.textContent = 'Đăng nhập thành công! Đang chuyển về trang chủ...';
+        setTimeout(() => location.href = 'index.html', 900);
+      } else {
+        message.style.background = '#fff0ed';
+        message.style.color = '#a33b2d';
+        message.textContent = 'Email hoặc mật khẩu chưa đúng. Em hãy kiểm tra lại hoặc đăng ký tài khoản mới.';
+      }
+    });
+  </script>
+</body>
+</html>

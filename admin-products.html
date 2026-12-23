@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Trang thêm sản phẩm eccomart (nội bộ)">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>Thêm sản phẩm - eccomart</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Css Styles -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" type="text/css">
+    <link rel="stylesheet" href="css/font-awesome.min.css" type="text/css">
+    <link rel="stylesheet" href="css/elegant-icons.css" type="text/css">
+    <link rel="stylesheet" href="css/nice-select.css" type="text/css">
+    <link rel="stylesheet" href="css/jquery-ui.min.css" type="text/css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css" type="text/css">
+    <link rel="stylesheet" href="css/slicknav.min.css" type="text/css">
+    <link rel="stylesheet" href="css/style.css" type="text/css">
+    <link rel="stylesheet" href="css/eccomart.css" type="text/css">
+    <link rel="stylesheet" href="css/index.css" type="text/css">
+    <style>
+        .adm-box { background: #fff; border-radius: 12px; padding: 28px; box-shadow: 0 2px 12px rgba(0,0,0,.06); margin-bottom: 24px; }
+        .adm-box h4 { margin-bottom: 16px; }
+        .adm-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 20px; }
+        .adm-grid .adm-full { grid-column: 1 / -1; }
+        .adm-label { display: block; font-weight: 700; margin-bottom: 4px; font-size: 14px; }
+        .adm-req::after { content: " *"; color: #d33; }
+        .adm-input { width: 100%; border: 1px solid #ddd; border-radius: 6px; padding: 8px 10px; font-size: 15px; }
+        textarea.adm-input { min-height: 70px; }
+        .adm-unit { display: grid; grid-template-columns: 1fr 1fr auto; gap: 8px; margin-bottom: 8px; }
+        .adm-btn { border: 0; border-radius: 6px; padding: 9px 16px; font-weight: 700; cursor: pointer; }
+        .adm-btn--main { background: #7fad39; color: #fff; }
+        .adm-btn--ghost { background: #eef3e4; color: #334; }
+        .adm-btn--danger { background: #fbe3e3; color: #a22; }
+        .adm-errors { background: #fdecec; color: #a22; border-radius: 6px; padding: 10px 14px; margin-bottom: 14px; display: none; }
+        .adm-errors.is-visible { display: block; }
+        .adm-errors ul { margin: 0; padding-left: 18px; }
+        .adm-msg { color: #2d6a2d; font-weight: 700; margin: 10px 0; min-height: 22px; }
+        .adm-msg.is-saved { background: #e6f4e6; border: 1px solid #9fd09f; border-radius: 6px; padding: 10px 14px; }
+        .adm-pending li { padding: 10px 0; border-bottom: 1px solid #eee; display: flex; justify-content: space-between; align-items: center; gap: 12px; list-style: none; }
+        .adm-pending small { color: #777; }
+        .adm-previews { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+        .adm-preview { width: 110px; font-size: 12px; text-align: center; }
+        .adm-preview img { width: 110px; height: 110px; object-fit: cover; border-radius: 8px; border: 2px solid #eee; display: block; }
+        .adm-preview.is-main img { border-color: #7fad39; }
+        .adm-preview span { display: block; word-break: break-all; margin: 4px 0; }
+        .adm-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+        @media (max-width: 767px) { .adm-grid, .adm-unit { grid-template-columns: 1fr; } }
+    </style>
+</head>
+
+<body>
+    <!-- Page Preloder -->
+    <div id="preloder">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Humberger Begin -->
+    <div class="humberger__menu__overlay"></div>
+    <div class="humberger__menu__wrapper">
+        <div class="humberger__menu__logo">
+            <a href="./index.html"><img src="img/logo-eccomart.png" alt="eccomart"></a>
+        </div>
+        <div class="humberger__menu__cart">
+            <ul>
+                <li><a href="#"><i class="fa fa-heart"></i> <span>0</span></a></li>
+                <li><a href="./shoping-cart.html"><i class="fa fa-shopping-bag"></i> <span data-cart-count>0</span></a></li>
+            </ul>
+            <div class="header__cart__price">Tạm tính: <span data-cart-total>0đ</span></div>
+        </div>
+        <div class="humberger__menu__widget">
+            <div class="header__top__right__auth">
+                <a href="#"><i class="fa fa-user"></i> Đăng nhập</a>
+            </div>
+        </div>
+        <nav class="humberger__menu__nav mobile-menu">
+            <ul>
+                <li class="active"><a href="./index.html">Trang chủ</a></li>
+                <li><a href="./shop-grid.html">Sản phẩm</a></li>
+                <li><a href="./shop-grid.html">Danh mục</a></li>
+                <li><a href="./blog.html">Tin tức</a></li>
+                <li><a href="./contact.html">Liên hệ</a></li>
+            </ul>
+        </nav>
+        <div class="humberger__menu__contact">
+            <ul>
+                <li><i class="fa fa-envelope"></i> eccomart@gmail.com</li>
+                <li>Giao hàng tận nơi · Đóng gói thân thiện môi trường</li>
+            </ul>
+        </div>
+    </div>
+    <!-- Humberger End -->
+
+    <!-- Header Section Begin -->
+    <header class="header">
+        <div class="eco-topbar">Giao hàng tận nơi · Đóng gói bằng túi giấy thân thiện môi trường</div>
+        <div class="container">
+            <div class="row header__main">
+                <div class="col-lg-3 col-md-6 col-6">
+                    <div class="header__logo">
+                        <a href="./index.html"><img src="img/logo-eccomart.png" alt="eccomart"></a>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-12 order-3 order-md-2">
+                    <form action="#" class="eco-search">
+                        <input type="text" placeholder="Tìm rau củ, trái cây, đồ dùng xanh...">
+                        <button type="submit" class="site-btn">Tìm</button>
+                    </form>
+                </div>
+                <div class="col-lg-3 col-md-6 col-6 order-2 order-md-3">
+                    <div class="eco-header-actions">
+                        <a href="#" class="eco-login"><i class="fa fa-user-o"></i> Đăng nhập</a>
+                        <a href="./shoping-cart.html" class="eco-cart"><i class="fa fa-shopping-bag"></i> Giỏ hàng (<span data-cart-count>0</span>)</a>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-12">
+                    <nav class="header__menu eco-menu">
+                        <ul>
+                            <li class="active"><a href="./index.html">Trang chủ</a></li>
+							<li><a href="./blog-details.html">Giới thiệu</a></li>
+                            <li><a href="./shop-grid.html">Sản phẩm</a></li>
+                            <li><a href="./blog.html">Bài viết</a></li>
+                            <li><a href="./contact.html">Liên hệ</a></li>
+
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+            <div class="humberger__open">
+                <i class="fa fa-bars"></i>
+            </div>
+        </div>
+    </header>
+    <!-- Header Section End -->
+
+    <!-- Admin Section Begin -->
+    <!-- Đăng nhập -->
+    <section id="adm-login-section" class="section-padding" style="padding:60px 0 80px;">
+        <div class="container">
+            <form id="adm-login-form" class="adm-box" style="max-width:420px;margin:0 auto;" novalidate>
+                <h4>Đăng nhập quản trị</h4>
+                <div id="adm-login-error" class="adm-errors" role="alert">Sai tên đăng nhập hoặc mật khẩu.</div>
+                <div style="margin-bottom:14px;">
+                    <label class="adm-label" for="adm-login-user">Tên đăng nhập</label>
+                    <input class="adm-input" id="adm-login-user" type="text" autocomplete="username">
+                </div>
+                <div style="margin-bottom:14px;">
+                    <label class="adm-label" for="adm-login-pass">Mật khẩu</label>
+                    <input class="adm-input" id="adm-login-pass" type="password" autocomplete="current-password">
+                </div>
+                <button type="submit" class="adm-btn adm-btn--main">Đăng nhập</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Admin Section Begin (chỉ hiện sau khi đăng nhập) -->
+    <section id="adm-app" class="section-padding" style="padding:40px 0 80px;display:none;">
+        <div class="container">
+            <h2>Thêm sản phẩm</h2>
+            <p class="eco-note">
+                Trang nội bộ, chỉ hiện sau khi đăng nhập.
+                Sau khi thêm xong, bấm <strong>Tải js/products.js mới</strong> rồi thay file cũ trong thư mục <code>js/</code>.
+                <button type="button" class="adm-btn adm-btn--ghost" id="adm-logout" style="margin-left:8px;">Đăng xuất</button>
+            </p>
+            <p>
+                products.js hiện có <strong id="adm-count">0</strong> sản phẩm.
+                Đang chờ lưu: <strong id="adm-pending-count">0</strong> sản phẩm.
+            </p>
+
+            <div class="adm-tabs">
+                <button type="button" class="adm-tab is-active" id="adm-tab-add">Thêm sản phẩm</button>
+                <button type="button" class="adm-tab" id="adm-tab-edit">Sửa sản phẩm</button>
+            </div>
+
+            <p id="adm-msg" class="adm-msg"></p>
+
+            <div id="adm-panel-edit" style="display:none;">
+                <div class="adm-box" id="adm-edit-list-box">
+                    <h4>Sản phẩm hiện có</h4>
+                    <input class="adm-input" id="adm-edit-search" type="search" placeholder="Tìm theo tên hoặc mã sản phẩm" style="margin-bottom:12px;">
+                    <ul id="adm-edit-list" class="adm-pending" style="padding:0;"></ul>
+                </div>
+                <div id="adm-edit-wrap" style="display:none;">
+                    <div class="adm-actions" style="margin-top:0;">
+                        <button type="button" class="adm-btn adm-btn--ghost" id="adm-edit-back">&larr; Quay lại danh sách</button>
+                    </div>
+                    <p id="adm-edit-status" class="adm-msg" style="display:none;"></p>
+                    <div id="adm-host-edit"></div>
+                </div>
+            </div>
+
+            <div id="adm-panel-add">
+                <div id="adm-host-add">
+            <form id="adm-form" class="adm-box" novalidate>
+                <h4 id="adm-form-title">Thông tin sản phẩm</h4>
+                <div id="adm-errors" class="adm-errors" role="alert"><ul id="adm-error-list"></ul></div>
+
+                <div class="adm-grid">
+                    <div>
+                        <label class="adm-label adm-req" for="adm-id">Mã sản phẩm (id)</label>
+                        <input class="adm-input" id="adm-id" type="text" placeholder="ví dụ: ca-hoi-tuoi">
+                        <small>Chữ thường không dấu, số và dấu gạch ngang. Không được trùng.</small>
+                    </div>
+                    <div>
+                        <label class="adm-label adm-req" for="adm-name">Tên sản phẩm</label>
+                        <input class="adm-input" id="adm-name" type="text" placeholder="ví dụ: Cá hồi tươi">
+                    </div>
+                    <div>
+                        <label class="adm-label adm-req" for="adm-cat">Danh mục</label>
+                        <select class="adm-input" id="adm-cat"></select>
+                    </div>
+                    <div class="adm-full">
+                        <label class="adm-label" for="adm-images">Ảnh sản phẩm (tối đa 5 ảnh)</label>
+                        <input class="adm-input" id="adm-images" type="file" accept="image/*" multiple>
+                        <small>Ảnh đầu tiên là ảnh chính. Tên file sẽ được ghi là <code>img/products/&lt;tên file&gt;</code>, nên hãy chép đúng các file này vào thư mục <code>img/products/</code>. Khoảng trắng trong tên file sẽ đổi thành dấu gạch ngang.</small>
+                        <div id="adm-img-preview" class="adm-previews"></div>
+                    </div>
+                    <div>
+                        <label class="adm-label" for="adm-tags">Nhãn (cách nhau bằng dấu phẩy)</label>
+                        <input class="adm-input" id="adm-tags" type="text" placeholder="ví dụ: Tươi sống, Thả vườn">
+                    </div>
+                    <div>
+                        <label class="adm-label" for="adm-discount">Giảm giá (%)</label>
+                        <input class="adm-input" id="adm-discount" type="number" min="0" max="99" step="1" placeholder="Để trống hoặc 0 nếu không giảm">
+                        <small>Nhập số %, ví dụ 10. Giá sau giảm được tính tự động.</small>
+                    </div>
+                    <div style="display:flex;align-items:flex-end;">
+                        <label style="font-weight:700;"><input type="checkbox" id="adm-featured"> Hiện ở mục sản phẩm nổi bật trang chủ</label>
+                    </div>
+
+                    <div class="adm-full">
+                        <span class="adm-label adm-req">Đơn vị bán và giá</span>
+                        <div id="adm-units"></div>
+                        <button type="button" class="adm-btn adm-btn--ghost" id="adm-add-unit">+ Thêm đơn vị</button>
+                        <small style="display:block;margin-top:6px;">Để ô giá trống nếu chưa có giá thật. Sản phẩm đó sẽ hiện "[cập nhật giá]" và không thêm vào giỏ được.</small>
+                    </div>
+
+                    <div>
+                        <label class="adm-label" for="adm-origin">Xuất xứ</label>
+                        <input class="adm-input" id="adm-origin" type="text" placeholder="ví dụ: Việt Nam">
+                    </div>
+                    <div>
+                        <label class="adm-label" for="adm-expiry">Hạn sử dụng</label>
+                        <input class="adm-input" id="adm-expiry" type="text" placeholder="ví dụ: 3 ngày trong ngăn mát">
+                    </div>
+                    <div class="adm-full">
+                        <label class="adm-label" for="adm-storage">Cách bảo quản</label>
+                        <textarea class="adm-input" id="adm-storage"></textarea>
+                    </div>
+                    <div class="adm-full">
+                        <label class="adm-label" for="adm-short">Mô tả ngắn (hiện ngay dưới giá)</label>
+                        <textarea class="adm-input" id="adm-short"></textarea>
+                        <small>Để trống thì dùng phần Mô tả chi tiết bên dưới.</small>
+                    </div>
+                    <div class="adm-full">
+                        <label class="adm-label" for="adm-description">Mô tả chi tiết (tab Thông tin sản phẩm)</label>
+                        <textarea class="adm-input" id="adm-description"></textarea>
+                        <small>Viết trung tính: không khẳng định chứng nhận hay công dụng sức khoẻ.</small>
+                    </div>
+                    <div class="adm-full">
+                        <label class="adm-label" for="adm-usage">Cách dùng</label>
+                        <textarea class="adm-input" id="adm-usage"></textarea>
+                    </div>
+                </div>
+
+                <div class="adm-actions">
+                    <button type="submit" class="adm-btn adm-btn--main" id="adm-submit">Thêm vào danh sách chờ</button>
+                    <button type="button" class="adm-btn adm-btn--ghost" id="adm-reset">Xoá trắng form</button>
+                    <button type="button" class="adm-btn adm-btn--ghost" id="adm-cancel-edit" style="display:none;">Huỷ sửa</button>
+                </div>
+            </form>
+                </div>
+
+            <div class="adm-box">
+                <h4>Danh sách chờ lưu</h4>
+                <ul id="adm-pending" class="adm-pending" style="padding:0;"></ul>
+                <p id="adm-empty">Chưa có sản phẩm nào đang chờ.</p>
+                <div class="adm-actions">
+                    <button type="button" class="adm-btn adm-btn--main" id="adm-download">Tải js/products.js mới</button>
+                    <button type="button" class="adm-btn adm-btn--danger" id="adm-clear">Xoá cả danh sách chờ</button>
+                </div>
+            </div>
+            </div>
+        </div>
+    </section>
+    <!-- Admin Section End -->
+
+    <!-- Footer Section Begin -->
+    <footer class="footer eco-footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer__about">
+                        <div class="footer__about__logo" style="height:72px;display:flex;align-items:center;margin:0 0 4px;">
+                            <a href="./index.html" style="background:transparent;padding:0;border-radius:0;display:inline-block;"><img src="img/logo-eccomart.png" alt="eccomart" style="height:72px;width:auto;"></a>
+                        </div>
+                        <p class="eco-footer__tagline">Ecco Mart mang đến những sản phẩm tươi ngon, an toàn và chất lượng, đồng hành cùng gia đình bạn trong hành trình sống xanh.</p>
+                        <ul class="eco-footer__contact">
+                            <li><i class="fa fa-map-marker"></i> <span>Địa chỉ: TP. Hồ Chí Minh</span></li>
+                            <li><i class="fa fa-phone"></i> <span>Điện thoại: 1900 1234</span></li>
+                            <li><i class="fa fa-envelope"></i> <span>Email: eccomart@gmail.com</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-6">
+                    <div class="footer__widget">
+                        <h6>Thông tin cửa hàng</h6>
+                        <ul>
+                            <li><a href="#">Giới thiệu về Ecco Mart</a></li>
+                            <li><a href="#">Danh mục sản phẩm</a></li>
+                            <li><a href="#">Chính sách giao hàng</a></li>
+                            <li><a href="#">Chính sách đổi trả</a></li>
+                            <li><a href="#">Chính sách bảo mật</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-12">
+                    <div class="footer__widget">
+                        <h6>Đăng ký nhận tin</h6>
+                        <p class="eco-footer__text">Nhận thông tin về sản phẩm mới và ưu đãi hấp dẫn từ Ecco Mart.</p>
+                        <form action="#" class="eco-footer__form">
+                            <input type="email" placeholder="Nhập email của bạn">
+                            <button type="submit" class="site-btn">ĐĂNG KÝ</button>
+                        </form>
+                        <h6>Mạng xã hội</h6>
+                        <div class="footer__widget__social">
+                            <a href="#" aria-label="Facebook"><i class="fa fa-facebook"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fa fa-instagram"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fa fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="footer__copyright">
+                        <div class="footer__copyright__text"><p>© 2026 Ecco Mart. Copyright.</p>
+                        <p><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+  Thiết kế từ template <a href="https://colorlib.com" target="_blank">Colorlib</a>
+  <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --></p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Footer Section End -->
+
+    <!-- Js Plugins -->
+    <script src="js/jquery-3.3.1.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.nice-select.min.js"></script>
+    <script src="js/jquery-ui.min.js"></script>
+    <script src="js/jquery.slicknav.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/shop.js?v=4"></script>
+    <script src="js/admin-products.js"></script>
+</body>
+
+</html>
